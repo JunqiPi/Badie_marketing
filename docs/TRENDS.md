@@ -23,6 +23,7 @@
 - 2026-11-25：Playwright 照样能用。15分制、badminton scoring、badminton california 是 No results；打羽毛球 能出结果（香港、马来西亚为主）。
 - 2026-11-26：Playwright 照样能用，10 个搜索页都有结果。badminton shoes 有结果（菲律宾求推荐鞋为主）；badminton 页开始混进网球帖。
 - 2026-11-27：Playwright 照样能用。no one to play badminton、遞球 是 No results；open play 页一半是足球（“open play goal”），没用；badminton court 几乎全是马来西亚团文。
+- 2026-11-28：Playwright 照样能用。Syed Modi 是 No results；pickleball dying、reclub 有结果，几乎全是菲律宾、马来西亚的 open play 报名帖（挂 reclub.co 链接）。
 - 搜索结果是“热门 + 最近”混排，几个月前的高赞帖会一直挂在前面。
 - 我们自己的主页不登录能看到简介、粉丝数和帖子正文，**看不到赞和回复数**。2026-11-12 晚 footwork 那条已经挂上去，0 粉丝。
 
@@ -121,6 +122,13 @@
 - **排球圈的借口清单**（2026-11-27）：“接球可以說有風 扣球可以說有光 舉球可以說手滑 發球…怎麼發不過？？？？” 225 赞。“一串借口 + 最后一个找不到借口”的格式，羽毛球可以借（注意别和“失误看拍子”撞）。
 - **新手被背着打的感动**（2026-11-27 看到，2024 年的帖）：“去零打遇到願意背我的高手真的是萬分感動…差點跪下來謝謝他” 276 赞。和 11-25 的“怕被好球友背着一直输”是一体两面。
 
+- **新同事打球不叫你**（2026-11-28，英文混马来语）：“no one is friendly enough to make you feel included… tengah cari orang nak join badminton and boleh tanya everyone except you”，3 天 4.7K 赞、239 回复、424 转发。被落下、没人开口叫你，是最大的共鸣点，和老板不敢开口问人是一体两面。
+- **“pickleball is dying” 一周刷屏**（2026-11-28）：“Now pickleball is dying…..give them courts back to tennissssss peopleeeee” 3.6K 赞；马来西亚 37 家场馆关门的帖 964 赞、206 分享；“Still badminton over pickle at anytime❤️❤️” 461 赞；也有人回“Never seen so many pickleball is dying posts in one week”。梗还热，但很快会过，要接就这几天。别踩 pickleball 球友，他们也是潜在用户。
+- **和陌生人打球当疗愈**（2026-11-28，英文）：“Playing badminton with strangers on reclub could be my new therapy 🥹” 23 小时 101 赞。英文圈用 🥹 表示又惨又暖。
+- **只是想听那一声**（2026-11-28）：傷退復出的臨打，被拍檔建議變換球路，“其實我只是正在享受打高遠球又快又響亮的聲音而已🤣” 2 天 127 赞、29 回复。打球的小私心，人人有。
+- **“打球一定要抱大腿嗎”**（2026-11-28）：一个人到处臨打不带搭档、不怕输的长文，6 天 175 赞、97 回复。“一个人去”还是热话题。
+- **一周七天都打**（2026-11-20 的帖，11-28 看到）：“Isnin - badminton / Selasa - badminton / … HAHAHAHAHA rip my body” 175 赞、35 回复。列表格式，最后一句自嘲身体。
+
 ## 热但不碰的
 
 - **双打性别站队**（2026-11-12）：骂男生双打叫女搭档顾前场，1.8K 赞、609 回复、762 分享；问招人帖“善待女生”是不是话术，41 回复。回复多半是吵架，品牌进去只会挨骂。我们写双打只写前后场、不带性别。
@@ -136,6 +144,5 @@
 
 ## 比赛日历（没核实，抓到的是 2026 年 3 月存的页面）
 
-- 11 月：Korea Open 3–8、Japan Masters 和 Kaohsiung Masters 10–15、Hong Kong Open 17–22、Syed Modi 24–29。要蹭比赛热点之前先查 BWF 官网确认。
-- 香港公开赛（11-17–22）已结束，过时。Syed Modi 11-24–29（勒克瑙，Super 300）洛杉矶没人关心，不接。
+- 香港公开赛已结束，过时；Syed Modi（11-24–29）11-29 决赛，洛杉矶没人关心，不接。12 月有 BWF 年终总决赛，接之前先查官网日期。
 - 2027-01-04：BWF 改 3×15 分制（已核实，bwfbadminton.com 2026-04-25 新闻）。Threads 上 badminton thanksgiving、black friday badminton 都搜不到，没有现成的羽毛球帖可接，只能自己写。
