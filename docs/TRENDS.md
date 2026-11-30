@@ -24,6 +24,7 @@
 - 2026-11-26：Playwright 照样能用，10 个搜索页都有结果。badminton shoes 有结果（菲律宾求推荐鞋为主）；badminton 页开始混进网球帖。
 - 2026-11-27：Playwright 照样能用。no one to play badminton、遞球 是 No results；open play 页一半是足球（“open play goal”），没用；badminton court 几乎全是马来西亚团文。
 - 2026-11-28：Playwright 照样能用。Syed Modi 是 No results；pickleball dying、reclub 有结果，几乎全是菲律宾、马来西亚的 open play 报名帖（挂 reclub.co 链接）。
+- 2026-11-29：Playwright 照样能用。late for badminton 是 No results；pickleball dying 能出结果，新帖大多是马来西亚关场和反驳帖。
 - 搜索结果是“热门 + 最近”混排，几个月前的高赞帖会一直挂在前面。
 - 我们自己的主页不登录能看到简介、粉丝数和帖子正文，**看不到赞和回复数**。2026-11-12 晚 footwork 那条已经挂上去，0 粉丝。
 
@@ -123,11 +124,18 @@
 - **新手被背着打的感动**（2026-11-27 看到，2024 年的帖）：“去零打遇到願意背我的高手真的是萬分感動…差點跪下來謝謝他” 276 赞。和 11-25 的“怕被好球友背着一直输”是一体两面。
 
 - **新同事打球不叫你**（2026-11-28，英文混马来语）：“no one is friendly enough to make you feel included… tengah cari orang nak join badminton and boleh tanya everyone except you”，3 天 4.7K 赞、239 回复、424 转发。被落下、没人开口叫你，是最大的共鸣点，和老板不敢开口问人是一体两面。
-- **“pickleball is dying” 一周刷屏**（2026-11-28）：“Now pickleball is dying…..give them courts back to tennissssss peopleeeee” 3.6K 赞；马来西亚 37 家场馆关门的帖 964 赞、206 分享；“Still badminton over pickle at anytime❤️❤️” 461 赞；也有人回“Never seen so many pickleball is dying posts in one week”。梗还热，但很快会过，要接就这几天。别踩 pickleball 球友，他们也是潜在用户。
+- **“pickleball is dying” 退潮了**（2026-11-28 刷屏，11-29 复查）：最高那条“give them courts back to tennissssss peopleeeee”还是 11-22 的 3.6K 赞；新帖只剩马来西亚关场清单（63 赞）和“Pickleball isn't dying. Some club business models are.”这类反驳。别再接。
 - **和陌生人打球当疗愈**（2026-11-28，英文）：“Playing badminton with strangers on reclub could be my new therapy 🥹” 23 小时 101 赞。英文圈用 🥹 表示又惨又暖。
 - **只是想听那一声**（2026-11-28）：傷退復出的臨打，被拍檔建議變換球路，“其實我只是正在享受打高遠球又快又響亮的聲音而已🤣” 2 天 127 赞、29 回复。打球的小私心，人人有。
 - **“打球一定要抱大腿嗎”**（2026-11-28）：一个人到处臨打不带搭档、不怕输的长文，6 天 175 赞、97 回复。“一个人去”还是热话题。
 - **一周七天都打**（2026-11-20 的帖，11-28 看到）：“Isnin - badminton / Selasa - badminton / … HAHAHAHAHA rip my body” 175 赞、35 回复。列表格式，最后一句自嘲身体。
+
+- **一本正经的物理双关**（2026-11-29）：“羽毛球為什麼會往下掉 因為有羽毛球場 ----場論” 17 小时 1.4K 赞、245 分享。和“为什么不叫 goodminton”同一路：傻问题 + 一本正经的答案，分享多过回复。
+- **把羽毛球说成最难的运动**（2026-11-29，pickleball 页的回复）：“Start him off with something simple. Bare knuckle boxing, chainsaw juggling… ONLY once he is fully ready…Badminton.” 396 赞。英文圈拿羽毛球当“终极难度”开玩笑，羽球人爱看。
+- **新手怕拖累人**（2026-11-29 看到，11-14 的帖）：“臨打的夥伴們會介意跟新手打嗎？有時候漏接球會覺得很不好意思” 114 赞、29 回复；“什麼時候才要學會獨當一面去打臨打🥺” 9 小时。“想去不敢去”还是台湾新手最大的情绪。
+- **选择题收尾**（2026-11-29）：教学帖结尾“如果只能選一個 A殺球 B步法 C控球 D防守 E全部都想要😂”，回复比赞多。最后一个选项放自嘲。
+- **小地方找球友的帖回复多**（2026-11-29）：“有沒有員林的朋友～～ 平日晚上可以一起出來打羽毛球的🙂” 15 小时 163 赞、34 回复、39 转发。
+- **台湾的对手在 Threads 推地图功能**（2026-11-29）：一个臨打 app 发“打開地圖，離家最近的臨打團一眼看到”，1 天 1 赞；排球报名 app 拍“探索俱樂部”系列（访问团主）81 赞。访问团主的内容比功能公告有人看。不点名。
 
 ## 热但不碰的
 
@@ -144,5 +152,6 @@
 
 ## 比赛日历（没核实，抓到的是 2026 年 3 月存的页面）
 
-- 香港公开赛已结束，过时；Syed Modi（11-24–29）11-29 决赛，洛杉矶没人关心，不接。12 月有 BWF 年终总决赛，接之前先查官网日期。
+- 香港公开赛、Syed Modi 已结束，过时。
+- **BWF 年终总决赛：2026-12-09 到 12-13，杭州**（2026-11-29 网页搜索，Wikipedia 和 BWF 赛历一致）。决赛日 12-13 或第二天可以接一条反应帖，过了就没人看。
 - 2027-01-04：BWF 改 3×15 分制（已核实，bwfbadminton.com 2026-04-25 新闻）。Threads 上 badminton thanksgiving、black friday badminton 都搜不到，没有现成的羽毛球帖可接，只能自己写。
