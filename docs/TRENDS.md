@@ -25,6 +25,7 @@
 - 2026-11-27：Playwright 照样能用。no one to play badminton、遞球 是 No results；open play 页一半是足球（“open play goal”），没用；badminton court 几乎全是马来西亚团文。
 - 2026-11-28：Playwright 照样能用。Syed Modi 是 No results；pickleball dying、reclub 有结果，几乎全是菲律宾、马来西亚的 open play 报名帖（挂 reclub.co 链接）。
 - 2026-11-29：Playwright 照样能用。late for badminton 是 No results；pickleball dying 能出结果，新帖大多是马来西亚关场和反驳帖。
+- 2026-11-30：Playwright 照样能用。badminton funny、总决赛、BWF World Tour Finals 是 No results；open play 几乎全是菲律宾 pickleball 的 reclub 报名帖；badminton、badminton beginner 几乎全是马来西亚招人帖。
 - 搜索结果是“热门 + 最近”混排，几个月前的高赞帖会一直挂在前面。
 - 我们自己的主页不登录能看到简介、粉丝数和帖子正文，**看不到赞和回复数**。2026-11-12 晚 footwork 那条已经挂上去，0 粉丝。
 
@@ -38,7 +39,6 @@
 
 - **一本正经的傻问题**（2026-11-12）：“为什么羽毛球不叫goodminton？”6.4K 赞、660 分享、66 回复（10-28 的帖）。分享远多于回复，是转给朋友的。英文里 badminton 的 bad 是现成的自嘲材料。
 - **臨打礼仪吐槽**（2026-11-12）：中阶球友太在意输赢、怪队友、专打弱的（147 赞、66 回复）；“不友善就只是没礼貌”（153 赞、46 回复）。
-- **季节点**：双 11 交换装备（70 赞、37 回复，2026-11-12）。11 月可以接购物的梗。
 - **pickleball 的 open play 槽点**（英文，2026-11-12）：四小时只打到六局（18 赞）；菲律宾球友把 open play 简写成 OP，吐槽 OP 上的搭档（149 赞、61 分享）。等场久、搭档不对付，羽毛球 open play 也一样。
 
 - **猜等级**（2026-11-13）：一条只问“藍衣服那個是幾級”的视频帖 3K 赞、143 回复（去年 12 月的帖，还挂在“羽球臨打”前排）。等级是能吵的话题，大家爱给别人打分。我们已经有 intermediate 和等级卡两条，别再连着发。
@@ -124,7 +124,6 @@
 - **新手被背着打的感动**（2026-11-27 看到，2024 年的帖）：“去零打遇到願意背我的高手真的是萬分感動…差點跪下來謝謝他” 276 赞。和 11-25 的“怕被好球友背着一直输”是一体两面。
 
 - **新同事打球不叫你**（2026-11-28，英文混马来语）：“no one is friendly enough to make you feel included… tengah cari orang nak join badminton and boleh tanya everyone except you”，3 天 4.7K 赞、239 回复、424 转发。被落下、没人开口叫你，是最大的共鸣点，和老板不敢开口问人是一体两面。
-- **“pickleball is dying” 退潮了**（2026-11-28 刷屏，11-29 复查）：最高那条“give them courts back to tennissssss peopleeeee”还是 11-22 的 3.6K 赞；新帖只剩马来西亚关场清单（63 赞）和“Pickleball isn't dying. Some club business models are.”这类反驳。别再接。
 - **和陌生人打球当疗愈**（2026-11-28，英文）：“Playing badminton with strangers on reclub could be my new therapy 🥹” 23 小时 101 赞。英文圈用 🥹 表示又惨又暖。
 - **只是想听那一声**（2026-11-28）：傷退復出的臨打，被拍檔建議變換球路，“其實我只是正在享受打高遠球又快又響亮的聲音而已🤣” 2 天 127 赞、29 回复。打球的小私心，人人有。
 - **“打球一定要抱大腿嗎”**（2026-11-28）：一个人到处臨打不带搭档、不怕输的长文，6 天 175 赞、97 回复。“一个人去”还是热话题。
@@ -136,6 +135,12 @@
 - **选择题收尾**（2026-11-29）：教学帖结尾“如果只能選一個 A殺球 B步法 C控球 D防守 E全部都想要😂”，回复比赞多。最后一个选项放自嘲。
 - **小地方找球友的帖回复多**（2026-11-29）：“有沒有員林的朋友～～ 平日晚上可以一起出來打羽毛球的🙂” 15 小时 163 赞、34 回复、39 转发。
 - **台湾的对手在 Threads 推地图功能**（2026-11-29）：一个臨打 app 发“打開地圖，離家最近的臨打團一眼看到”，1 天 1 赞；排球报名 app 拍“探索俱樂部”系列（访问团主）81 赞。访问团主的内容比功能公告有人看。不点名。
+
+- **一本正经问一个犯规问题**（2026-11-30）：“對方打過來的羽毛球快壓線的時候吹一口氣讓他界外算犯規嗎” 23 小时 70 赞、19 回复、18 转发。和“場論”“goodminton”同一路：傻问题、认真问，转发多。
+- **炫耀一件很小很久以前的荣誉**（2026-11-30，英文，不是羽毛球圈）：“I think my wife forgets sometimes that back in first grade… my teacher picked me to be the line leader for the entire month of April.” 1 天 38.8K 赞、3.3K 回复、1.4K 分享；pickleball 页有人接“I was the Pickleball champion of my Sophomore PE class in the year 2000”。格式：“i think people forget sometimes that i …” + 一件小到好笑的成就。正在爆，几天内有效。
+- **新手求新手友善的团又一波**（2026-11-30）：“好想找人一起打羽球🤩 有可接受新手友善的嗎😍” 13 小时 73 赞、27 回复；“求新手友善、新手比較多的的羽球團🥺” 13 小时 19 赞、21 回复。团文把“新手友善‼️”连写三遍。团主那边也在叹“最近臨打也太難找人了”。
+- **在新城市交朋友**（2026-11-30，英文）：“How does one make more Seattle friends when traditional methods aren't working? Asking for a friend that's totally not me” 49 赞、50 回复。回复和赞一样多，“asking for a friend”还在用。
+- **pickleball 的找球 app 在 Threads 发上线帖**（2026-11-30）：温哥华一个 app 用 ✅ 条列功能，7 赞；菲律宾个人开发者的计分 app 几乎没互动。功能条列没人看，又一次验证。
 
 ## 热但不碰的
 
