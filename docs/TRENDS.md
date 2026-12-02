@@ -26,6 +26,7 @@
 - 2026-11-28：Playwright 照样能用。Syed Modi 是 No results；pickleball dying、reclub 有结果，几乎全是菲律宾、马来西亚的 open play 报名帖（挂 reclub.co 链接）。
 - 2026-11-29：Playwright 照样能用。late for badminton 是 No results；pickleball dying 能出结果，新帖大多是马来西亚关场和反驳帖。
 - 2026-11-30：Playwright 照样能用。badminton funny、总决赛、BWF World Tour Finals 是 No results；open play 几乎全是菲律宾 pickleball 的 reclub 报名帖；badminton、badminton beginner 几乎全是马来西亚招人帖。
+- 2026-12-01：Playwright 照样能用。World Tour Finals badminton 是 No results；badminton smash、badminton partner 几乎全是马来西亚、菲律宾的团文和合照；臨打 混着排球和匹克球。
 - 搜索结果是“热门 + 最近”混排，几个月前的高赞帖会一直挂在前面。
 - 我们自己的主页不登录能看到简介、粉丝数和帖子正文，**看不到赞和回复数**。2026-11-12 晚 footwork 那条已经挂上去，0 粉丝。
 
@@ -142,12 +143,21 @@
 - **在新城市交朋友**（2026-11-30，英文）：“How does one make more Seattle friends when traditional methods aren't working? Asking for a friend that's totally not me” 49 赞、50 回复。回复和赞一样多，“asking for a friend”还在用。
 - **pickleball 的找球 app 在 Threads 发上线帖**（2026-11-30）：温哥华一个 app 用 ✅ 条列功能，7 赞；菲律宾个人开发者的计分 app 几乎没互动。功能条列没人看，又一次验证。
 
+- **“場論”还在涨**（2026-12-01 复查）：两天从 1.4K 涨到 3.5K 赞、421 分享，回复只有 7。傻问题 + 一本正经的答案，是这两周最稳的格式。
+- **贵的爱好 vs 平民爱好清单**（2026-12-01，马来西亚）：“Hobi T20 vs B40 / T20: Golf Polo Tenis Pickleball … / B40: Futsal Badminton Joging Memancing” 1 天 1.8K 赞、657 回复。大家在回复里报自己是哪边。羽毛球是“人人都打的平民运动”，羽球人认这个身份。写的时候自嘲羽毛球，不贬别的球。
+- **怪拍子不怪自己**（2026-12-01，英文）：“not me playing with a broken racket and not even knowing it 😭” 4 天 193 赞。和 11-26 的“失误后看拍子”是一个梗，中英都有人用。
+- **臨打臭脸**（2026-12-01）：“打臨打會臭臉的人是不是都很不快樂？” 14 小时 28 赞、22 回复。团文的“臭臉勿入”“黑面/教練上身勿join”天天出现，人人认得。
+- **被羽毛球打**（2025 年的帖，2026-12-01 看到还挂在“打羽毛球”前排）：“我以為我在打羽毛球，結果羽毛球在打我🙂‍↕️🫡” 2.1K 赞、121 分享。一句反转，转发型。
+- **香港找不到快乐级**（2026-12-01）：“場都初級以上根本搵唔到快樂級嘅場打”。和台湾的“求新手友善团”是同一个需求，香港说“快樂級”。
+
 ## 热但不碰的
 
 - **双打性别站队**（2026-11-12）：骂男生双打叫女搭档顾前场，1.8K 赞、609 回复、762 分享；问招人帖“善待女生”是不是话术，41 回复。回复多半是吵架，品牌进去只会挨骂。我们写双打只写前后场、不带性别。
 
 - **“歡迎害羞球友”**（2026-11-15）：新竹的臨打招人帖写“歡樂羽球，新手友善 歡迎害羞球友”，13 赞（招人帖里算高的）。“害羞”已经是招人帖的卖点词，和老板不敢开口的梗对得上。
 - **羽毛球还是羽球**（2026-11-15）：一场 VTuber 见面会的答题环节，答“羽球”被判错、只认“羽毛球”，粉丝的心得帖 290 赞。叫法之争在台湾圈外也有人在意（和零打/臨打是一类）。
+
+- **Gen Z 员工请病假去打羽毛球**（2026-12-01，马来西亚老板吐槽）：2 天 2K 赞、297 回复。职场代际骂战，不碰。
 
 ## 互动低的格式（别学）
 
