@@ -27,6 +27,7 @@
 - 2026-11-29：Playwright 照样能用。late for badminton 是 No results；pickleball dying 能出结果，新帖大多是马来西亚关场和反驳帖。
 - 2026-11-30：Playwright 照样能用。badminton funny、总决赛、BWF World Tour Finals 是 No results；open play 几乎全是菲律宾 pickleball 的 reclub 报名帖；badminton、badminton beginner 几乎全是马来西亚招人帖。
 - 2026-12-01：Playwright 照样能用。World Tour Finals badminton 是 No results；badminton smash、badminton partner 几乎全是马来西亚、菲律宾的团文和合照；臨打 混着排球和匹克球。
+- 2026-12-02：Playwright 照样能用。badminton hobby 是 No results；badminton doubles 大半是马来西亚招人帖和旧比赛帖；臨打 混着排球。
 - 搜索结果是“热门 + 最近”混排，几个月前的高赞帖会一直挂在前面。
 - 我们自己的主页不登录能看到简介、粉丝数和帖子正文，**看不到赞和回复数**。2026-11-12 晚 footwork 那条已经挂上去，0 粉丝。
 
@@ -138,7 +139,6 @@
 - **台湾的对手在 Threads 推地图功能**（2026-11-29）：一个臨打 app 发“打開地圖，離家最近的臨打團一眼看到”，1 天 1 赞；排球报名 app 拍“探索俱樂部”系列（访问团主）81 赞。访问团主的内容比功能公告有人看。不点名。
 
 - **一本正经问一个犯规问题**（2026-11-30）：“對方打過來的羽毛球快壓線的時候吹一口氣讓他界外算犯規嗎” 23 小时 70 赞、19 回复、18 转发。和“場論”“goodminton”同一路：傻问题、认真问，转发多。
-- **炫耀一件很小很久以前的荣誉**（2026-11-30，英文，不是羽毛球圈）：“I think my wife forgets sometimes that back in first grade… my teacher picked me to be the line leader for the entire month of April.” 1 天 38.8K 赞、3.3K 回复、1.4K 分享；pickleball 页有人接“I was the Pickleball champion of my Sophomore PE class in the year 2000”。格式：“i think people forget sometimes that i …” + 一件小到好笑的成就。正在爆，几天内有效。
 - **新手求新手友善的团又一波**（2026-11-30）：“好想找人一起打羽球🤩 有可接受新手友善的嗎😍” 13 小时 73 赞、27 回复；“求新手友善、新手比較多的的羽球團🥺” 13 小时 19 赞、21 回复。团文把“新手友善‼️”连写三遍。团主那边也在叹“最近臨打也太難找人了”。
 - **在新城市交朋友**（2026-11-30，英文）：“How does one make more Seattle friends when traditional methods aren't working? Asking for a friend that's totally not me” 49 赞、50 回复。回复和赞一样多，“asking for a friend”还在用。
 - **pickleball 的找球 app 在 Threads 发上线帖**（2026-11-30）：温哥华一个 app 用 ✅ 条列功能，7 赞；菲律宾个人开发者的计分 app 几乎没互动。功能条列没人看，又一次验证。
@@ -149,6 +149,10 @@
 - **臨打臭脸**（2026-12-01）：“打臨打會臭臉的人是不是都很不快樂？” 14 小时 28 赞、22 回复。团文的“臭臉勿入”“黑面/教練上身勿join”天天出现，人人认得。
 - **被羽毛球打**（2025 年的帖，2026-12-01 看到还挂在“打羽毛球”前排）：“我以為我在打羽毛球，結果羽毛球在打我🙂‍↕️🫡” 2.1K 赞、121 分享。一句反转，转发型。
 - **香港找不到快乐级**（2026-12-01）：“場都初級以上根本搵唔到快樂級嘅場打”。和台湾的“求新手友善团”是同一个需求，香港说“快樂級”。
+
+- **新手自报水平用一句自嘲**（2026-12-02）：“我是新手，打的到球，但不會專業動作…有人願意教我嗎😂” 1 天 132 赞、21 回复、30 转发；“程度大概是會被朋友嫌棄的那種？😂”。不写等级数字也能说清楚水平，正合我们“不写几级”的规矩。
+- **搭档的一句“没关系”**（2026-12-02，英文，菲律宾 pickleball）：新手感谢搭档，“your simple ‘Okay ra na’ meant so much”。和道歉梗是一体两面，可以从被安慰的人那边写。
+- **试了 pickleball 想回羽毛球**（2026-12-02，马来西亚）：“First time main pickle. Nak stick to badminton je boleh tak? 🥲” 14 赞。羽球人对 pickleball 的身份对立还在，写的时候不贬对方。
 
 ## 热但不碰的
 
@@ -169,4 +173,5 @@
 
 - 香港公开赛、Syed Modi 已结束，过时。
 - **BWF 年终总决赛：2026-12-09 到 12-13，杭州**（2026-11-29 网页搜索，Wikipedia 和 BWF 赛历一致）。决赛日 12-13 或第二天可以接一条反应帖，过了就没人看。
+- 2026-12-02：马来西亚媒体标题提到总决赛的“抵制”传闻，网页搜索查不到来源，不碰。分组抽签 12-05。
 - 2027-01-04：BWF 改 3×15 分制（已核实，bwfbadminton.com 2026-04-25 新闻）。Threads 上 badminton thanksgiving、black friday badminton 都搜不到，没有现成的羽毛球帖可接，只能自己写。
