@@ -28,6 +28,7 @@
 - 2026-11-30：Playwright 照样能用。badminton funny、总决赛、BWF World Tour Finals 是 No results；open play 几乎全是菲律宾 pickleball 的 reclub 报名帖；badminton、badminton beginner 几乎全是马来西亚招人帖。
 - 2026-12-01：Playwright 照样能用。World Tour Finals badminton 是 No results；badminton smash、badminton partner 几乎全是马来西亚、菲律宾的团文和合照；臨打 混着排球和匹克球。
 - 2026-12-02：Playwright 照样能用。badminton hobby 是 No results；badminton doubles 大半是马来西亚招人帖和旧比赛帖；臨打 混着排球。
+- 2026-12-03：Playwright 照样能用。i miss badminton 是 No results；badminton players、badminton date 几乎全是马来西亚招人帖；BWF 能出结果（马来西亚媒体的总决赛种子帖）；臨打 一半是排球。
 - 搜索结果是“热门 + 最近”混排，几个月前的高赞帖会一直挂在前面。
 - 我们自己的主页不登录能看到简介、粉丝数和帖子正文，**看不到赞和回复数**。2026-11-12 晚 footwork 那条已经挂上去，0 粉丝。
 
@@ -154,6 +155,12 @@
 - **搭档的一句“没关系”**（2026-12-02，英文，菲律宾 pickleball）：新手感谢搭档，“your simple ‘Okay ra na’ meant so much”。和道歉梗是一体两面，可以从被安慰的人那边写。
 - **试了 pickleball 想回羽毛球**（2026-12-02，马来西亚）：“First time main pickle. Nak stick to badminton je boleh tak? 🥲” 14 赞。羽球人对 pickleball 的身份对立还在，写的时候不贬对方。
 
+- **badminton date**（2026-12-03，英文，马来西亚）：“ngl badminton date is too much perfect btw” 9 小时 251 赞、22 转发。把打羽毛球当理想约会，新的，能接。
+- **一句开放问句拉回复**（2026-12-03，大盘帖）：“Over 50? Name one thing you started late that you're glad you did.” 1 天 1.2K 赞、801 回复。格式可借，问题要小。
+- **干货长文被收藏**（2026-12-03 看到，11-04 的帖）：“羽球新手們，面對現實吧……米字步先自己練到肌肉記憶” 1K 赞、189 回复、567 分享。我们不写教学，只从“看完长文的人”那边自嘲。
+- **“謝謝手下留情”**（2026-12-03，香港）：“幾年無打初中街場 謝謝手下留情” 44 赞、82 分享。打完球的客气话，港台都用。
+- **团文新说法“麻煩高手們溫柔對待”**（2026-12-03，高雄）：和“新手友善”“臭臉勿入”一家。11-30、12-01 两天的草稿都是团文梗，先停几天。
+
 ## 热但不碰的
 
 - **双打性别站队**（2026-11-12）：骂男生双打叫女搭档顾前场，1.8K 赞、609 回复、762 分享；问招人帖“善待女生”是不是话术，41 回复。回复多半是吵架，品牌进去只会挨骂。我们写双打只写前后场、不带性别。
@@ -162,6 +169,7 @@
 - **羽毛球还是羽球**（2026-11-15）：一场 VTuber 见面会的答题环节，答“羽球”被判错、只认“羽毛球”，粉丝的心得帖 290 赞。叫法之争在台湾圈外也有人在意（和零打/臨打是一类）。
 
 - **Gen Z 员工请病假去打羽毛球**（2026-12-01，马来西亚老板吐槽）：2 天 2K 赞、297 回复。职场代际骂战，不碰。
+- **“小水滴互追 / 洋流”互粉潮**（2026-12-03，台湾）：1.2K 赞，带政治站队，不碰。
 
 ## 互动低的格式（别学）
 
