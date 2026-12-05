@@ -29,6 +29,7 @@
 - 2026-12-01：Playwright 照样能用。World Tour Finals badminton 是 No results；badminton smash、badminton partner 几乎全是马来西亚、菲律宾的团文和合照；臨打 混着排球和匹克球。
 - 2026-12-02：Playwright 照样能用。badminton hobby 是 No results；badminton doubles 大半是马来西亚招人帖和旧比赛帖；臨打 混着排球。
 - 2026-12-03：Playwright 照样能用。i miss badminton 是 No results；badminton players、badminton date 几乎全是马来西亚招人帖；BWF 能出结果（马来西亚媒体的总决赛种子帖）；臨打 一半是排球。
+- 2026-12-04：Playwright 照样能用。badminton draw、badminton cold、first time badminton 是 No results；pickleball partner 几乎全是旧的找搭档帖；pickleball 页是英文大盘里最有料的。
 - 搜索结果是“热门 + 最近”混排，几个月前的高赞帖会一直挂在前面。
 - 我们自己的主页不登录能看到简介、粉丝数和帖子正文，**看不到赞和回复数**。2026-11-12 晚 footwork 那条已经挂上去，0 粉丝。
 
@@ -161,6 +162,12 @@
 - **“謝謝手下留情”**（2026-12-03，香港）：“幾年無打初中街場 謝謝手下留情” 44 赞、82 分享。打完球的客气话，港台都用。
 - **团文新说法“麻煩高手們溫柔對待”**（2026-12-03，高雄）：和“新手友善”“臭臉勿入”一家。11-30、12-01 两天的草稿都是团文梗，先停几天。
 
+- **陌生搭档给你起名字**（2026-12-04 看到，11-27 的帖，菲律宾 pickleball）：搭档不知道她名字，一直喊她 Bianca，“BIANCA WHO?!?! … The confidence in assigning me a whole new identity. 😭😂” 8.3K 赞、257 回复。open play 和陌生人打一下午不知道名字，人人有过。从“记不住名字的那个人”那边写，不说别人坏话。
+- **side quests 清单**（2026-12-04，英文大盘）：“side quests i would recommend to anyone” 一行一个小目标，2.1K 赞、94 转发。羽毛球版最后一行放自嘲。
+- **一句立场**（2026-12-04）：“I'm playing pickleball to enjoy not to compete.” 271 赞、55 转发。和“歡樂局”“勿勝負魔人”同一种情绪。
+- **新手“獨當一面”去臨打**（2026-12-04）：“什麼時候才要學會獨當一面去打臨打🥺” 5 天 172 赞、31 回复；“好想找人一起打羽球🤩 有可接受新手友善的嗎😍” 4 天 140 赞、49 回复。一个人去的勇气，台湾这周最稳。
+- **双打里“站着不动”**（2025 年的帖，2026-12-04 看到还挂在“羽球”前排）：“我最好的幫忙就是站在原地不動” 697 赞、374 分享。一句自嘲，转发型。
+
 ## 热但不碰的
 
 - **双打性别站队**（2026-11-12）：骂男生双打叫女搭档顾前场，1.8K 赞、609 回复、762 分享；问招人帖“善待女生”是不是话术，41 回复。回复多半是吵架，品牌进去只会挨骂。我们写双打只写前后场、不带性别。
@@ -181,5 +188,6 @@
 
 - 香港公开赛、Syed Modi 已结束，过时。
 - **BWF 年终总决赛：2026-12-09 到 12-13，杭州**（2026-11-29 网页搜索，Wikipedia 和 BWF 赛历一致）。决赛日 12-13 或第二天可以接一条反应帖，过了就没人看。
+- 2026-12-04：分组抽签 12-05，今天 Threads 上还没有抽签帖（badminton draw 是 No results）。
 - 2026-12-02：马来西亚媒体标题提到总决赛的“抵制”传闻，网页搜索查不到来源，不碰。分组抽签 12-05。
 - 2027-01-04：BWF 改 3×15 分制（已核实，bwfbadminton.com 2026-04-25 新闻）。Threads 上 badminton thanksgiving、black friday badminton 都搜不到，没有现成的羽毛球帖可接，只能自己写。
