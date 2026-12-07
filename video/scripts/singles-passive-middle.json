@@ -1,0 +1,171 @@
+{
+  "_note": "战术题 #15（单打防守，被吊到网前只能勉强够到）。说明见 singles-passive-middle.md。时间以中文母版为准，四种语言共用；只换字。**词** = 荧光绿重点词，\n = 换行。音乐和前几集同一套参数（同一条时间网格）。",
+  "duration": 38.0,
+  "fps": 30,
+  "music": {
+    "bpm": 120,
+    "key": "A",
+    "first_downbeat": 1.0,
+    "drop": 3.0,
+    "full": 15.0,
+    "resolve": 31.0,
+    "tail": 36.3,
+    "dips": [[2.4, 3.0], [14.2, 15.0], [30.4, 31.0]]
+  },
+  "sfx": {
+    "transition": 3.0,
+    "reveal": 15.0,
+    "miss": 30.555,
+    "rule": 31.0
+  },
+  "sheet": [1.6, 4.2, 7.0, 9.6, 13.5, 16.0, 21.4, 22.8, 24.6, 29.9, 30.7, 33.0],
+  "subs": [
+    [0.5, 3.0, "hook"],
+    [3.0, 7.0, "analogy"],
+    [7.0, 11.0, "mechanism"],
+    [11.0, 15.0, "reversal"],
+    [15.0, 19.0, "answer"],
+    [19.0, 23.0, "ready"],
+    [23.0, 27.0, "middle"],
+    [27.0, 31.0, "miss"],
+    [34.7, 37.8, "cta"]
+  ],
+  "cards": [
+    [3.0, 5.6, "c1"],
+    [15.0, 16.6, "c2"],
+    [27.0, 28.8, "c3"],
+    [31.0, 36.3, "c4"]
+  ],
+  "text": {
+    "zh": {
+      "font": "zh",
+      "series": "SINGLES · DEFENSE · #15",
+      "title": "网前只能勉强够到，球**往哪放**？",
+      "titleBig": "网前只能勉强够到，\n球**往哪放**？",
+      "tag": "单打",
+      "hook": "选 **A、B 还是 C**？",
+      "analogy": "放到**边上**，\n他的角度一下打开",
+      "mechanism": "放到**中间**，\n他就没有角度",
+      "reversal": "你退回中间，\n**一步**就够得到",
+      "answer": "轻轻放回**网前中间**",
+      "ready": "他在中间，\n只能**往上挑**",
+      "middle": "你也回到中间，\n**这球救回来了**",
+      "miss": "他在边上一勾对角，\n你**接不到**",
+      "cta": "测测你的水平 → **主页链接**",
+      "c1": ["WHERE CAN HE GO", "他能打到哪？"],
+      "c2": ["THE ANSWER", "答案：**A**"],
+      "c3": ["COMMON MISTAKE", "放边角呢？"],
+      "c4": ["THE RULE", "被动了，\n就往**中间**回"],
+      "labels": {
+        "low": "勉强够到",
+        "wide": "角度大",
+        "narrow": "没角度",
+        "step": "一步够到",
+        "lift": "只能挑",
+        "back": "回到中间",
+        "hook": "勾对角",
+        "late": "接不到"
+      }
+    },
+    "ja": {
+      "font": "ja",
+      "series": "SINGLES · DEFENSE · #15",
+      "title": "ネット前でギリギリ、**どこに返す**？",
+      "titleBig": "ネット前でギリギリ、\n**どこに返す**？",
+      "tag": "シングルス",
+      "hook": "**A・B・C**、どれ？",
+      "analogy": "サイドだと、\n相手に**角度**ができる",
+      "mechanism": "真ん中なら、\n**角度**がない",
+      "reversal": "自分も真ん中に戻れば\n**一歩**で届く",
+      "answer": "ネット前の**真ん中**へ、そっと",
+      "ready": "真ん中からは\n**上げる**しかない",
+      "middle": "自分も真ん中に戻って\n**立て直せる**",
+      "miss": "サイドからクロスネット、\n**届かない**",
+      "cta": "レベル診断→**プロフのリンク**",
+      "c1": ["WHERE CAN HE GO", "相手の返球は？"],
+      "c2": ["THE ANSWER", "正解：**A**"],
+      "c3": ["COMMON MISTAKE", "サイドなら？"],
+      "c4": ["THE RULE", "苦しいときは\n**真ん中**へ"],
+      "labels": {
+        "low": "ギリギリ",
+        "wide": "角度が広い",
+        "narrow": "角度なし",
+        "step": "一歩で届く",
+        "lift": "上げるだけ",
+        "back": "真ん中に戻る",
+        "hook": "クロスネット",
+        "late": "届かない"
+      }
+    },
+    "ko": {
+      "font": "ko",
+      "series": "SINGLES · DEFENSE · #15",
+      "title": "네트 앞에서 겨우 받을 때, **어디로**?",
+      "titleBig": "네트 앞에서 겨우 받을 때,\n**어디로** 보낼까?",
+      "tag": "단식",
+      "hook": "**A, B, C** 중에 뭐예요?",
+      "analogy": "옆으로 보내면\n상대 **각도**가 확 열려요",
+      "mechanism": "가운데로 보내면\n**각**이 안 나와요",
+      "reversal": "가운데로 돌아오면\n**한 발**이면 닿아요",
+      "answer": "네트 앞 **가운데**로 살짝",
+      "ready": "가운데에서는\n**띄우기만** 할 수 있어요",
+      "middle": "다시 가운데로 돌아와서\n**랠리를 이어 가요**",
+      "miss": "옆에서 대각 헤어핀,\n**못 받아요**",
+      "cta": "레벨 테스트는 **프로필 링크**에서",
+      "c1": ["WHERE CAN HE GO", "상대는 어디로 칠까?"],
+      "c2": ["THE ANSWER", "정답: **A**"],
+      "c3": ["COMMON MISTAKE", "옆으로 보내면?"],
+      "c4": ["THE RULE", "밀릴 때는\n**가운데**로"],
+      "labels": {
+        "low": "겨우 닿음",
+        "wide": "각도 넓음",
+        "narrow": "각 없음",
+        "step": "한 발이면 닿음",
+        "lift": "띄우기만",
+        "back": "가운데로",
+        "hook": "대각 헤어핀",
+        "late": "못 받음"
+      }
+    },
+    "en": {
+      "font": "en",
+      "series": "SINGLES · DEFENSE · #15",
+      "title": "Barely reaching it at the net. **Where to?**",
+      "titleBig": "Barely reaching it\nat the net. **Where to?**",
+      "tag": "SINGLES",
+      "hook": "**A, B or C?**",
+      "analogy": "Put it **wide**,\nand his angles open up",
+      "mechanism": "Put it in the **middle**,\nand there's no angle",
+      "reversal": "You get back to the middle.\n**One step** covers it",
+      "answer": "Tip it softly to the **middle**",
+      "ready": "From the middle,\nhe can only **lift**",
+      "middle": "You're back in the middle.\n**Rally saved**",
+      "miss": "From the side he goes cross.\nYou **can't reach it**",
+      "cta": "Find your level → **link in bio**",
+      "c1": ["WHERE CAN HE GO", "Where can he hit it?"],
+      "c2": ["THE ANSWER", "Answer: **A**"],
+      "c3": ["COMMON MISTAKE", "Put it wide?"],
+      "c4": ["THE RULE", "Under pressure?\nPlay it to the **middle**"],
+      "labels": {
+        "low": "barely reaching",
+        "wide": "wide angles",
+        "narrow": "no angle",
+        "step": "one step",
+        "lift": "lift only",
+        "back": "back in the middle",
+        "hook": "cross net shot",
+        "late": "can't reach"
+      }
+    }
+  },
+  "impact": {
+    "events": [
+      {"type": "block", "at": 0.9, "p": [2.025, 0.551], "h": 0.25, "gain": 0.7},
+      {"type": "block", "at": 19.9, "p": [2.025, 0.551], "h": 0.25, "slow": true, "gain": 0.7},
+      {"type": "block", "at": 21.3, "p": [0.35, -0.45], "h": 0.5, "slow": true},
+      {"type": "block", "at": 29.105, "p": [2.025, 0.551], "h": 0.25, "gain": 0.7},
+      {"type": "block", "at": 29.805, "p": [1.9, -0.55], "h": 0.9, "stop": true, "shake": true},
+      {"type": "land", "at": 30.555, "p": [-1.9, 1.0], "h": 0, "shake": true, "quiet": true}
+    ]
+  }
+}

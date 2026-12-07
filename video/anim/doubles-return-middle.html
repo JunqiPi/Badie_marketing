@@ -1,0 +1,492 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!--
+  战术题 #12「接短发球拿不准，回哪里最稳？」（双打 · 前场）的动画画面。1080×1920。
+  画面只由 window.render(t) 决定（t = 秒），没有 CSS 动画、没有随机数，逐帧截图每次都一样。
+  window.setup(spec, lang) 先把文字放好（spec = video/scripts/doubles-return-middle.json）。
+  镜头、球场、球、勾叉、文字排版和前几集共用 common.js（坐标和镜头的约定写在那里）；这里只写这一集的场景。
+-->
+<style>
+@font-face{font-family:BZH;src:url('file:///C:/Windows/Fonts/NotoSansSC-VF.ttf');font-weight:100 900}
+@font-face{font-family:BJA;src:url('file:///C:/Windows/Fonts/NotoSansJP-VF.ttf');font-weight:100 900}
+@font-face{font-family:BKO;src:url('file:///C:/Windows/Fonts/malgunbd.ttf');font-weight:100 900}
+@font-face{font-family:BEN;src:url('file:///C:/Windows/Fonts/seguibl.ttf');font-weight:100 900}
+@font-face{font-family:BLAB;src:url('file:///C:/Windows/Fonts/bahnschrift.ttf');font-weight:100 900}
+:root{--lime:#D4F33F;--warm:#FF6A3D;--pale:#E6F0E2;--bg:#0E1A14}
+html,body{margin:0;padding:0;width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden}
+svg{position:absolute;left:0;top:0}
+.t{position:absolute;left:0;width:1080px;text-align:center;white-space:pre;color:#F3F7EF;font-weight:900;
+   transform-origin:50% 50%;will-change:transform,opacity}
+body.zh .t{font-family:BZH,sans-serif}
+body.ja .t{font-family:BJA,sans-serif}
+body.ko .t{font-family:BKO,sans-serif;font-weight:700}
+body.en .t{font-family:BEN,sans-serif}
+.hl{color:var(--lime);text-shadow:0 0 14px rgba(212,243,63,.45)}
+.lab{font-family:BLAB,sans-serif !important;font-weight:600 !important;letter-spacing:.32em;text-transform:uppercase}
+/* 顶栏放在安全区里（y 300–398），右边不进右侧 140 px */
+#wordmark{left:84px;width:auto;top:300px;font-family:BEN,sans-serif !important;font-size:36px;color:var(--lime);
+  text-shadow:0 0 16px rgba(212,243,63,.35);letter-spacing:.01em}
+#series{left:auto;right:150px;width:auto;top:313px;font-size:20px;color:rgba(230,240,226,.62)}
+#title{top:352px;line-height:1.14;text-shadow:0 2px 18px rgba(0,0,0,.8)}
+#titleBig{top:0;line-height:1.14;text-shadow:0 0 28px rgba(212,243,63,.28),0 2px 24px rgba(0,0,0,.9)}
+.sub{top:0;line-height:1.3;font-size:54px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.cap{display:inline-block;padding:10px 34px 14px;border-radius:30px;background:rgba(8,15,11,.74);
+  box-shadow:0 0 40px 18px rgba(8,15,11,.55)}
+.clab{font-size:26px;color:var(--lime);text-shadow:0 0 12px rgba(212,243,63,.6)}
+.ctxt{line-height:1.16;color:#F6FBE6;text-shadow:0 0 26px rgba(212,243,63,.5),0 0 70px rgba(212,243,63,.22),0 2px 20px rgba(0,0,0,.8)}
+.lbl{position:absolute;left:0;top:0;white-space:pre;font-weight:800;font-size:30px;padding:3px 14px 5px;border-radius:999px;
+  background:rgba(10,20,14,.78);border:2px solid currentColor;transform-origin:0 0;will-change:transform,opacity}
+body.zh .lbl{font-family:BZH,sans-serif} body.ja .lbl{font-family:BJA,sans-serif}
+body.ko .lbl{font-family:BKO,sans-serif;font-weight:700} body.en .lbl{font-family:BEN,sans-serif;font-size:27px}
+.lbl.lime{color:var(--lime);box-shadow:0 0 14px rgba(212,243,63,.35)} .lbl.pale{color:var(--pale)}
+.lbl.warm{color:var(--warm);box-shadow:0 0 14px rgba(255,106,61,.35)}
+#endmark{top:740px;font-family:BEN,sans-serif !important;font-size:190px;color:var(--lime);
+  text-shadow:0 0 40px rgba(212,243,63,.55),0 0 90px rgba(212,243,63,.25)}
+</style></head>
+<body class="zh"><div id="stage">
+<svg id="svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <radialGradient id="bgGrad" cx="540" cy="900" r="1150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16301F"/><stop offset=".45" stop-color="#0F1E16"/><stop offset="1" stop-color="#0A130E"/>
+    </radialGradient>
+    <linearGradient id="topFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B140F" stop-opacity=".97"/><stop offset=".62" stop-color="#0B140F" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#0B140F" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="botFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B140F" stop-opacity="0"/><stop offset=".35" stop-color="#0B140F" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#0B140F" stop-opacity=".95"/>
+    </linearGradient>
+    <radialGradient id="floorGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#CFE9B0" stop-opacity=".07"/><stop offset=".6" stop-color="#CFE9B0" stop-opacity=".025"/>
+      <stop offset="1" stop-color="#CFE9B0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="scrimGrad" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#0A130E" stop-opacity=".9"/><stop offset=".55" stop-color="#0A130E" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#0A130E" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="g1" filterUnits="userSpaceOnUse" x="-1200" y="-2000" width="3480" height="5920">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="g2" filterUnits="userSpaceOnUse" x="-1200" y="-2000" width="3480" height="5920">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bgGrad)"/>
+  <ellipse cx="540" cy="1780" rx="760" ry="420" fill="url(#floorGlow)"/>
+  <ellipse cx="540" cy="120" rx="620" ry="260" fill="url(#floorGlow)" opacity=".6"/>
+  <g id="world">
+    <g id="court"></g>
+    <g id="paths">
+      <polygon id="wedgeA" fill="rgba(212,243,63,.13)" stroke="#D4F33F" stroke-linejoin="round"/>
+      <polygon id="wedgeB" fill="rgba(255,106,61,.12)" stroke="#FF6A3D" stroke-linejoin="round"/>
+      <circle id="reachMe" fill="rgba(212,243,63,.05)" stroke="#D4F33F"/>
+      <circle id="reachPa" fill="rgba(212,243,63,.05)" stroke="#D4F33F"/>
+      <path id="ga0" fill="none" stroke="#E6F0E2" stroke-linecap="round"/>
+      <path id="ga1" fill="none" stroke="#E6F0E2" stroke-linecap="round"/>
+      <path id="ga2" fill="none" stroke="#E6F0E2" stroke-linecap="round"/>
+      <path id="gb0" fill="none" stroke="#FF6A3D" stroke-linecap="round"/>
+      <path id="gb1" fill="none" stroke="#FF6A3D" stroke-linecap="round"/>
+      <path id="pA" fill="none" stroke="#D4F33F" stroke-linecap="round" filter="url(#g1)"/>
+      <path id="pB" fill="none" stroke="#E6F0E2" stroke-linecap="round" filter="url(#g1)"/>
+      <ellipse id="gapBand" fill="rgba(255,106,61,.10)" stroke="#FF6A3D"/>
+      <line id="lunge" stroke="#FF6A3D" stroke-linecap="round"/>
+    </g>
+    <g id="opts"></g>
+    <circle id="pulse1" fill="none" stroke="#D4F33F" stroke-width="4" filter="url(#g1)"/>
+    <circle id="pulse2" fill="none" stroke="#FF6A3D" stroke-width="5" filter="url(#g1)"/>
+    <g id="opps"></g>
+    <g id="players"></g>
+    <g id="sh1"></g><g id="sh2"></g>
+    <g id="marks"></g>
+  </g>
+<rect x="0" y="0" width="1080" height="430" fill="url(#topFade)"/>
+  <rect x="0" y="1500" width="1080" height="420" fill="url(#botFade)" opacity=".7"/>
+  <ellipse id="scrim" cx="540" cy="600" rx="560" ry="175" fill="url(#scrimGrad)" opacity="0"/>
+</svg>
+<div id="wordmark" class="t">Badie</div>
+<div id="series" class="t lab"></div>
+<div id="title" class="t"></div>
+<div id="titleBig" class="t"></div>
+<div id="labels"></div>
+<div id="subs"></div>
+<div id="cards"></div>
+<div id="endmark" class="t">Badie</div>
+</div>
+<script src="common.js"></script>
+<script>
+'use strict';
+// ---- 镜头 ----
+// 只用一个镜头（不推拉）。这一集的球都在网两边的前场，所以字幕不压网，放到我们后面（顶边 1320，和 #04 一样）；
+// 开头大字和章节卡放在对方后场（中心 y≈600），那里只有他的同伴站着。
+// 安全区：C 的圈 y≈456，对方同伴 y≈573，发球的人 y≈748，A/B 圈 y≈780/754，网 y≈960，我 y≈1088，同伴 y≈1248
+const FULL = { cx: 0, cy: -1.15, s: 90 };
+const MOVES = [];
+const CAP_TOP = 1320;                          // 字幕顶边：两行字幕底边约 1490
+
+// ---- 位置（米；原点 = 网的中点，x 向右、y 向我方）----
+// 双打接发球：他从右区（画面左边）发了一个好的短球到我们右区，过网就往下掉，扑不了。
+// 发球的人发完站到网前中间，他的同伴在后场中间；我上前在网前接，同伴在我后面。
+const SV = [-0.35, -2.15];                      // 发球的人发球时
+const S0 = [0.0, -2.5];                         // 发完站在网前中间
+const OB = [0.05, -4.3];                        // 他的同伴，后场中间
+const ME0 = [0.55, 2.25], MR = [0.42, 1.42];    // 我：接发球的站位 → 上前一步
+const CP = [0.35, 0.8], HC = 1.2;               // 我接球的点（离地 1.2 米，比网低，扑不了）
+const PA0 = [-0.7, 3.25];                       // 同伴在我后面
+const A = [0.05, -1.75], B = [2.45, -2.4], C = [0.9, -5.6];   // 平搓中路、推到边线（不够贴线）、挑后场
+const RK = 0.62;                                // 拍面中心离身体中心（米）
+// 平球过网：高度 h = h0·(1−f) + k·sin(πf)，过网高一点点、过网就往下走；f 随时间减速：f = 1 − (1−u)^1.4。数值只用来排先后，不上屏
+const flatH = (h0, k, f) => h0 * (1 - f) + k * Math.sin(Math.PI * f);
+const fOf = (u) => 1 - Math.pow(1 - clamp01(u), 1.4);
+const uOf = (f) => 1 - Math.pow(1 - f, 1 / 1.4);
+const TN_A = 0.6, K_A = 1.05;                   // 平搓中路：0.6 秒，过网约 1.7 米
+const TN_B = 0.65, K_B = 1.1;                   // 推到边线：0.65 秒
+const TN_X = 0.8, K_X = 1.5;                    // 他从边上勾对角：0.8 秒
+const F_IS = 0.88, F_IC = 0.85;                 // 他在哪一段够到：中路（低处 0.53 米）/ 边上（0.68 米）
+const IS = lerp2(CP, A, F_IS), H_IS = flatH(HC, K_A, F_IS);
+const IC = lerp2(CP, B, F_IC), H_IC = flatH(HC, K_B, F_IC);
+const T_IS = uOf(F_IS) * TN_A, T_IC = uOf(F_IC) * TN_B;
+const DS2 = [0.12, -2.03];                      // 他上前一步，在低处够到中路的球
+const DC2 = [1.55, -2.25];                      // 他往边上跨一步接
+const G = [-2.45, 1.15];                        // 他勾对角的落点：我们左边网前的空当
+const PL2 = [-0.55, 3.45];                      // 演示：同伴挪一步接他挑过来的球
+const LT = [-0.39, 2.85], H_LT = 2.5;           // 挑过来的球到同伴拍子上
+const MEF = [0.85, 1.45];                       // 推完边线，我往右跟
+const ME3 = [-0.75, 1.3];                       // 他勾对角，我往左扑，来不及
+const PAR = [0.45, 3.2];                        // 同伴往右挪，护直线
+const PA3 = [-0.4, 2.8];                        // 同伴往左追，来不及
+const LIFT = 1.2;                               // 他挑高球（真实秒数）
+// 回球范围（楔形）：从中路回来，落点都在我们两人一步之内；从边上回来，几乎是整个半场
+const RR = 1.25;                                // 一步够得着（米）
+const WA = [[-1.55, 2.6], [1.35, 2.1]];
+const WB = [[2.95, 3.3], [-2.95, 1.0]];
+const GA = [[-1.2, 2.75], [0.95, 1.85], [-0.2, 2.2]];   // 机制段：从中路示意的三种回球，都在圈里
+const GB = [[2.85, 3.1], G];                    // 反转段：从边上，直线和对角
+
+// ---- 时间点（秒）：和前几集同一条两小节网格 ----
+const T = {
+  title: 0.3, opt: [1.2, 1.333, 1.467], serveEnd: 2.0, go: [0.6, 1.9],
+  mech: 5.6, wedgeA: [6.0, 6.8], reach: [6.5, 7.1], ga: [7.5, 8.2, 8.9], mechEnd: 10.8,
+  rev: 10.9, wedgeB: [11.6, 12.4], gb: [12.0, 12.5], shift: [12.6, 13.4], back: [14.5, 15.1],
+  reveal: 15.0, aLit: [16.8, 17.4],
+  sm1: 19.6, mid: [23.0, 26.5],
+  missCard: 27.0, reset: [27.2, 27.8], rule: 31.0,
+  end: 36.3, loop: 37.6, dur: 38.0,
+};
+T.hit1 = T.sm1 + T_IS / 0.5;                     // 0.5× 慢放：他在低处够到
+T.liftLand = T.hit1 + LIFT / 0.5;                // 挑过来的球到同伴拍子上
+T.land3 = 30.555;                                // 常见错误：勾对角落地对在 30.555（音乐 30.4–31.0 几乎无声）
+T.contact = T.land3 - TN_X;
+T.sm3 = T.contact - T_IC;
+window.TIMES = T;
+
+// ---- 选项：三个落点（A 平搓中路，B 推到边线，C 挑后场）----
+const OPTS = [['A', A, [0, 47]], ['B', B, [0, 47]], ['C', C, [38, 9]]];   // C 的字母写在右边，免得碰开头大字
+const opts = {};
+function buildOpts() {
+  for (const [k, p, off] of OPTS) {
+    const g = el('g', {}, $('opts'));
+    const ring = el('circle', { cx: 0, cy: 0, r: 17, fill: 'none', 'stroke-width': 3, 'stroke-dasharray': '6 5' }, g);
+    const txt = el('text', { x: off[0], y: off[1], 'text-anchor': 'middle', 'font-family': 'BLAB', 'font-weight': 700, 'font-size': 26 }, g);
+    txt.textContent = k;
+    opts[k] = { g, ring, txt, p };
+  }
+}
+let M = {};
+function buildMarks() {
+  M = { okA: mark('ok', LIME, 12), noB: mark('no', WARM, 10), noC: mark('no', WARM, 10),
+        ok1: mark('ok', LIME, 15), miss: mark('no', WARM, 17) };
+}
+
+// ---- 我们两个人（实心荧光绿点 + 朝向小三角 + 拍子）----
+const PL = [];
+function buildPlayers() {
+  for (let i = 0; i < 2; i++) {
+    const g = el('g', {}, $('players'));
+    PL.push({ g, arm: el('line', { stroke: LIME, 'stroke-linecap': 'round' }, g), head: el('ellipse', { fill: 'none', stroke: LIME }, g),
+              c: el('circle', { fill: LIME, filter: 'url(#g2)' }, g), w: el('polygon', { fill: LIME }, g) });
+  }
+}
+function drawPlayer(o, st, rkOp) {
+  const z = ZF(), mr = 13 * z;
+  o.g.setAttribute('transform', `translate(${X(st.p[0])},${Y(st.p[1])})`);
+  o.c.setAttribute('r', mr);
+  const fa = st.face * Math.PI / 180;
+  const wpt = (r, a) => `${Math.cos(fa + a) * r},${Math.sin(fa + a) * r}`;
+  o.w.setAttribute('points', `${wpt(mr + 13 * z, 0)} ${wpt(mr + 4 * z, -0.42)} ${wpt(mr + 4 * z, 0.42)}`);
+  const ra = st.rk * Math.PI / 180, rkPx = RK * CAM.s, headR = 0.13 * CAM.s;
+  const armEnd = Math.max(mr + 2, rkPx - headR);
+  o.arm.setAttribute('x1', Math.cos(ra) * mr); o.arm.setAttribute('y1', Math.sin(ra) * mr);
+  o.arm.setAttribute('x2', Math.cos(ra) * armEnd); o.arm.setAttribute('y2', Math.sin(ra) * armEnd);
+  o.arm.setAttribute('stroke-width', 3 * Math.sqrt(z));
+  o.head.setAttribute('cx', Math.cos(ra) * rkPx); o.head.setAttribute('cy', Math.sin(ra) * rkPx);
+  o.head.setAttribute('rx', headR); o.head.setAttribute('ry', headR * 0.72);
+  o.head.setAttribute('transform', `rotate(${st.rk},${Math.cos(ra) * rkPx},${Math.sin(ra) * rkPx})`);
+  o.head.setAttribute('stroke-width', 3 * Math.sqrt(z));
+  o.arm.setAttribute('opacity', rkOp); o.head.setAttribute('opacity', rkOp);
+}
+function swing(t, at) { return t >= at - 0.1 && t < at + 0.35 ? Math.sin(Math.PI * clamp01((t - at + 0.1) / 0.45)) : 0; }
+const RK_B = angW(MR, CP);                       // 拍子伸向网前的球
+// 我在 t 秒的状态
+function meAt(t) {
+  if (t >= T.loop) t = 0;
+  const s = { p: ME0, face: -90, rk: -90 };
+  if (t >= T.go[0]) {                                        // 上前一步，拍子伸到球下面
+    const k = tw(t, T.go[0], T.go[1], easeInOut);
+    s.p = lerp2(ME0, MR, k); s.rk = lerp(-90, RK_B, k);
+  }
+  if (t >= T.shift[0] && t < T.reveal + 0.2) {               // 反转：球到了边上，我往右跟
+    s.p = lerp2(MR, MEF, tw(t, T.shift[0], T.shift[1], easeInOut));
+    if (t >= T.back[0]) s.p = lerp2(MEF, MR, tw(t, T.back[0], T.back[1], easeInOut));
+  }
+  if (t >= T.sm1 && t < T.reset[1]) s.rk = lerp(RK_B, -90, tw(t, T.sm1 + 0.2, T.sm1 + 0.9));   // 搓完，拍子举在网前
+  if (t >= T.reset[0] && t < T.sm3) s.rk = lerp(-90, RK_B, tw(t, T.reset[0], T.reset[1]));
+  if (t >= T.sm3 + 0.1) {                                    // 常见错误：推完往右跟，他勾对角，我往左扑
+    s.p = lerp2(MR, MEF, tw(t, T.sm3 + 0.1, T.contact, easeInOut)); s.rk = lerp(RK_B, -80, tw(t, T.sm3 + 0.1, T.contact));
+    if (t >= T.contact + 0.08) {
+      const k = tw(t, T.contact + 0.08, T.land3 + 0.05, easeInOut), a = angW(ME3, G);
+      s.p = lerp2(MEF, ME3, k); s.face = lerp(-90, a, k); s.rk = lerp(-80, a - 10, k);
+    }
+  }
+  if (t >= T.rule - 0.3) {                                   // 规则卡：回到网前，拍子伸向球
+    const k = tw(t, T.rule - 0.3, T.rule + 0.4, easeInOut), a = angW(ME3, G);
+    s.p = lerp2(ME3, MR, k); s.face = lerp(a, -90, k); s.rk = lerp(a - 10, RK_B, k);
+  }
+  for (const at of [T.sm1, T.sm3]) { const w = swing(t, at); if (w > 0) s.rk = lerp(s.rk, RK_B - 35, w); }
+  return s;
+}
+function partnerAt(t) {
+  if (t >= T.loop) t = 0;
+  const s = { p: PA0, face: -90, rk: -100 };
+  if (t >= T.shift[0] && t < T.reveal + 0.2) {               // 反转：往右挪，护直线
+    s.p = lerp2(PA0, PAR, tw(t, T.shift[0], T.shift[1], easeInOut));
+    if (t >= T.back[0]) s.p = lerp2(PAR, PA0, tw(t, T.back[0], T.back[1], easeInOut));
+  }
+  if (t >= T.hit1 + 0.2 && t < T.reset[1]) {                 // 演示：挪一步，举拍接他挑过来的球
+    const k = tw(t, T.hit1 + 0.2, T.liftLand - 0.3, easeInOut);
+    s.p = lerp2(PA0, PL2, k); s.rk = lerp(-100, angW(PL2, LT), k);
+    if (t >= T.reset[0]) { const k2 = tw(t, T.reset[0], T.reset[1], easeInOut); s.p = lerp2(PL2, PA0, k2); s.rk = lerp(angW(PL2, LT), -100, k2); }
+  }
+  if (t >= T.sm3 + 0.1) {                                    // 常见错误：往右挪，再往左追，来不及
+    s.p = lerp2(PA0, PAR, tw(t, T.sm3 + 0.1, T.contact + 0.05, easeInOut));
+    if (t >= T.contact + 0.12) {
+      const k = tw(t, T.contact + 0.12, T.land3 + 0.1, easeInOut), a = angW(PA3, G);
+      s.p = lerp2(PAR, PA3, k); s.face = lerp(-90, a, k); s.rk = lerp(-100, a - 15, k);
+    }
+  }
+  if (t >= T.rule - 0.3) {
+    const k = tw(t, T.rule - 0.3, T.rule + 0.4, easeInOut), a = angW(PA3, G);
+    s.p = lerp2(PA3, PA0, k); s.face = lerp(a, -90, k); s.rk = lerp(a - 15, -100, k);
+  }
+  return s;
+}
+
+// ---- 对方两个人（橙色空心点，朝着我）----
+function oppsAt(t) {
+  if (t >= T.loop) t = 0;
+  let s = lerp2(SV, S0, tw(t, 0.3, 1.5, easeInOut));         // 发完站到网前中间
+  if (t >= T.mech) s = lerp2(S0, DS2, tw(t, T.mech, T.mech + 0.6, easeInOut));            // 机制：球在中路，他上前在低处接
+  if (t >= T.rev) s = lerp2(DS2, DC2, tw(t, T.rev, T.rev + 0.6, easeInOut));             // 反转：球在边上，他跨到边上接
+  if (t >= T.back[0]) s = lerp2(DC2, S0, tw(t, T.back[0], T.back[1], easeInOut));
+  if (t >= T.sm1 + 0.05) {                                                                 // 演示：上前一步低手够到，再退回去
+    s = lerp2(S0, DS2, tw(t, T.sm1 + 0.05, T.hit1 - 0.02, easeInOut));
+    if (t >= T.hit1 + 0.4) s = lerp2(DS2, S0, tw(t, T.hit1 + 0.4, T.hit1 + 2.0, easeInOut));
+  }
+  if (t >= T.sm3 - 0.05) s = lerp2(S0, DC2, tw(t, T.sm3 - 0.05, T.contact - 0.03, easeInOut));   // 常见错误：跨到边上接
+  if (t >= T.rule) s = lerp2(DC2, S0, tw(t, T.rule, T.rule + 0.6, easeInOut));
+  return [s, OB];
+}
+const OPP = [];
+function buildOpps() {
+  for (let i = 0; i < 2; i++) {
+    const g = el('g', {}, $('opps'));
+    OPP.push({ g, c: el('circle', { fill: '#2A140C', stroke: WARM, filter: 'url(#g2)' }, g), w: el('polygon', { fill: WARM }, g),
+               arm: el('line', { stroke: WARM, 'stroke-linecap': 'round', opacity: 0 }, g) });
+  }
+}
+function drawOpp(o, p, hit, reach, faceTo) {
+  const z = ZF(), r = 14 * z * (1 + 0.25 * hit);
+  const face = angW(p, faceTo);
+  o.g.setAttribute('transform', `translate(${X(p[0])},${Y(p[1])})`);
+  o.c.setAttribute('r', r); o.c.setAttribute('stroke-width', 4.5 * Math.sqrt(z));
+  const fa = face * Math.PI / 180;
+  const wpt = (rr, a) => `${Math.cos(fa + a) * rr},${Math.sin(fa + a) * rr}`;
+  o.w.setAttribute('points', `${wpt(r + 13 * z, 0)} ${wpt(r + 4 * z, -0.42)} ${wpt(r + 4 * z, 0.42)}`);
+  if (reach) {                                                 // 伸拍：一条短线指向球
+    const a = Math.atan2(reach[1] - p[1], reach[0] - p[0]), L = Math.min(dist(p, reach), RK) * CAM.s;
+    o.arm.setAttribute('x1', Math.cos(a) * r); o.arm.setAttribute('y1', Math.sin(a) * r);
+    o.arm.setAttribute('x2', Math.cos(a) * L); o.arm.setAttribute('y2', Math.sin(a) * L);
+    o.arm.setAttribute('stroke-width', 3 * Math.sqrt(z)); o.arm.setAttribute('opacity', reach[2]);
+  } else o.arm.setAttribute('opacity', 0);
+}
+
+// ---- 球 ----
+const hang = (op) => ({ p: CP, h: HC, fly: false, op });
+const serveH = (k) => 1.1 * (1 - k) + HC * k + 0.75 * Math.sin(Math.PI * Math.pow(k, 0.8));   // 过网约 1.66 米，过网就往下掉
+function flatAt(from, to, h0, k, f) { return { p: lerp2(from, to, f), h: flatH(h0, k, f), fly: f < 1 }; }
+function shuttle1(t) {
+  if (t >= T.loop) t = 0;
+  if (t < T.serveEnd) {                                    // 第一帧：他的短发球在空中，过网就往下掉，到我拍子前
+    const k = lerp(0.35, 1, 1 - (1 - t / T.serveEnd) ** 1.3);
+    return { p: lerp2(SV, CP, k), h: serveH(k), fly: true, op: 1 };
+  }
+  if (t < T.sm1) return hang(1 - 0.65 * Math.min(tw(t, T.mech - 0.2, T.mech + 0.2), 1 - tw(t, 14.6, 15.0)));   // 机制、反转时变淡（示意球在别处）
+  if (t < T.reset[0]) {                                    // 演示（0.5× 慢放）：平搓中路 → 他低手够到，只能挑 → 球到同伴拍子上
+    if (t < T.hit1) return { ...flatAt(CP, A, HC, K_A, fOf((t - T.sm1) * 0.5 / TN_A)), op: 1 };
+    const u = clamp01((t - T.hit1) / (LIFT / 0.5));
+    if (u < 1) return { p: lerp2(IS, LT, u), h: lerp(H_IS, H_LT, u) + 4.5 * Math.sin(Math.PI * u), fly: true, op: 1 };
+    return { p: LT, h: H_LT, fly: false, op: 1 - tw(t, 26.5, 26.9, lin) };
+  }
+  if (t < T.sm3) return hang(tw(t, T.reset[1], T.reset[1] + 0.3));
+  if (t < T.rule) {                                        // 常见错误（真实速度）：推到边线，他在边上接，勾对角到空当
+    if (t < T.contact) return { ...flatAt(CP, B, HC, K_B, fOf((t - T.sm3) / TN_B)), op: 1 };
+    const u = (t - T.contact) / TN_X;
+    if (u < 1) return { ...flatAt(IC, G, H_IC, K_X, fOf(u)), op: 1 };
+    return { p: G, h: 0, fly: false, op: 1 - tw(t, 30.7, 31.0, lin) };
+  }
+  if (t < T.end) return hang(tw(t, T.rule + 0.4, T.rule + 0.7));
+  return null;
+}
+function shuttle2(t) {                                     // 示意球：机制段在中路他够到的地方，反转段在边上
+  if (t >= T.mech && t < T.mechEnd + 0.1) return { p: IS, h: H_IS, fly: false, op: 0.9 * vis(t, T.mech + 0.3, T.mechEnd, 0.3, 0.3) };
+  if (t >= T.rev + 0.2 && t < T.back[0] + 0.2) return { p: IC, h: H_IC, fly: false, op: 0.9 * vis(t, T.rev + 0.4, T.back[0] + 0.1, 0.3, 0.3) };
+  return null;
+}
+
+// ---- 文字 ----
+const LABEL_STYLE = { small: 'lime', reach: 'lime', big: 'warm', gap: 'warm', low: 'pale', attack: 'lime', cross: 'warm' };
+const SIZES = { zh: { title: 40, big: 84, sub: 56, card: 124 }, ja: { title: 38, big: 76, sub: 54, card: 110 },
+                ko: { title: 36, big: 72, sub: 50, card: 104 }, en: { title: 32, big: 66, sub: 50, card: 98 } };
+const CARD_Y = { c1: 600, c2: 600, c3: 600, c4: 600 };   // 卡片中心：对方后场（只有他的同伴站着），不挡网前
+window.setup = function (spec, lang) {
+  setupText(spec, lang, { sizes: SIZES, cardY: CARD_Y, bigY: 600, labelStyle: LABEL_STYLE });
+  buildCourt('doubles'); court.tag.textContent = TX.tag; buildOpts(); buildMarks(); buildOpps(); buildPlayers(); buildShuttle('sh1'); buildShuttle('sh2'); setupImpact(spec);
+  return { fonts: [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family) };
+};
+
+// ---- 每一帧 ----
+function dashLine(path, from, to, p, op, w, z) {
+  const q = lerp2(from, to, clamp01(p));
+  path.setAttribute('d', `M${X(from[0])},${Y(from[1])} L${X(q[0])},${Y(q[1])}`);
+  path.setAttribute('opacity', p > 0 ? op : 0); path.setAttribute('stroke-width', w);
+  path.style.strokeDasharray = `${10 * z} ${9 * z}`;
+}
+function wedge(poly, from, ends, p, op, z) {               // 从击球点张开的回球范围；p = 张开的比例
+  const k = clamp01(p);
+  const a = lerp2(from, ends[0], k), b = lerp2(from, ends[1], k);
+  poly.setAttribute('points', `${X(from[0])},${Y(from[1])} ${X(a[0])},${Y(a[1])} ${X(b[0])},${Y(b[1])}`);
+  poly.setAttribute('opacity', p > 0 ? op : 0); poly.setAttribute('stroke-width', 2.5 * Math.sqrt(z));
+}
+function ring(c, at, op, z) {
+  c.setAttribute('cx', X(at[0])); c.setAttribute('cy', Y(at[1])); c.setAttribute('r', RR * CAM.s);
+  c.setAttribute('opacity', op); c.setAttribute('stroke-width', 2.5 * Math.sqrt(z));
+  c.setAttribute('stroke-dasharray', `${7 * z} ${7 * z}`);
+}
+window.render = function (t) {
+  const inLoop = t >= T.loop;
+  const ts = impactWarp(inLoop ? 0 : t);          // 冲击停帧（JSON 没有 impact 时原样）
+  CAM = camAt(t, MOVES);
+  const z = ZF();
+  const worldOp = inLoop ? tw(t, T.loop, T.dur - 0.05) : 1 - tw(t, T.end, T.end + 0.3);
+  $('world').setAttribute('opacity', worldOp);
+  drawCourt();
+
+  // 对方：够到球时稍微放大一下，伸拍
+  const [sv, ob] = oppsAt(ts);
+  let h1 = 0;
+  if (ts >= T.hit1 && ts < T.hit1 + 0.3) h1 = 1 - (ts - T.hit1) / 0.3;
+  if (ts >= T.contact && ts < T.contact + 0.3) h1 = 1 - (ts - T.contact) / 0.3;
+  let r1 = null;
+  if (ts >= T.mech + 0.3 && ts < T.mechEnd) r1 = [IS[0], IS[1], vis(ts, T.mech + 0.3, T.mechEnd, 0.3, 0.3)];
+  else if (ts >= T.rev + 0.4 && ts < T.back[0] + 0.1) r1 = [IC[0], IC[1], vis(ts, T.rev + 0.4, T.back[0] + 0.1, 0.3, 0.3)];
+  else if (ts >= T.hit1 - 0.45 && ts < T.hit1 + 0.7) r1 = [IS[0], IS[1], Math.min(tw(ts, T.hit1 - 0.45, T.hit1 - 0.1), 1 - tw(ts, T.hit1 + 0.35, T.hit1 + 0.7, lin))];
+  else if (ts >= T.contact - 0.2 && ts < T.contact + 0.5) r1 = [IC[0], IC[1], Math.min(tw(ts, T.contact - 0.2, T.contact - 0.05), 1 - tw(ts, T.contact + 0.25, T.contact + 0.5, lin))];
+  drawOpp(OPP[0], sv, h1, r1, MR);
+  drawOpp(OPP[1], ob, 0, null, MR);
+
+  // 我们
+  const me = meAt(ts), pa = partnerAt(ts);
+  drawPlayer(PL[0], me, 1); drawPlayer(PL[1], pa, 1);
+
+  // 回球范围：中路（荧光绿，窄，落在两人的圈里）/ 边上（橙色，几乎整个半场）
+  const midV = ts < 20 ? vis(ts, T.wedgeA[0], T.mechEnd, 0.2, 0.3) : vis(ts, T.mid[0], T.mid[1], 0.3, 0.3);
+  const midP = ts < 20 ? tw(ts, T.wedgeA[0], T.wedgeA[1], easeInOut) : tw(ts, T.mid[0], T.mid[0] + 0.6, easeInOut);
+  wedge($('wedgeA'), IS, WA, midP, midV, z);
+  wedge($('wedgeB'), IC, WB, tw(ts, T.wedgeB[0], T.wedgeB[1], easeInOut), vis(ts, T.wedgeB[0], 14.8, 0.2, 0.3), z);
+  const rv = Math.max(vis(ts, T.reach[0], T.mechEnd, 0.4, 0.3), 0.55 * vis(ts, T.wedgeB[0] + 0.4, 14.8, 0.4, 0.3), vis(ts, T.mid[0] + 0.3, T.mid[1], 0.4, 0.3));
+  ring($('reachMe'), MR, rv * 0.8, z); ring($('reachPa'), PA0, rv * 0.8, z);
+  const dw = 3 * Math.sqrt(z);
+  GA.forEach((q, i) => dashLine($(`ga${i}`), IS, q, tw(ts, T.ga[i], T.ga[i] + 0.35, easeOutCubic), 0.85 * (1 - tw(ts, T.mechEnd - 0.3, T.mechEnd, lin)), dw, z));
+  GB.forEach((q, i) => dashLine($(`gb${i}`), IC, q, tw(ts, T.gb[i], T.gb[i] + 0.4, easeOutCubic), 0.9 * (1 - tw(ts, 14.5, 14.8, lin)), dw, z));
+
+  // 我的两条回球线：平搓中路（荧光绿）、推边线（淡白）
+  let aOp = 0, aP = 0, bOp = 0;
+  if (ts >= T.aLit[0] && ts < T.missCard) { aP = tw(ts, T.aLit[0], T.aLit[1], easeInOut); aOp = ts < T.sm1 + 1.2 ? 1 : 0.35; aOp *= 1 - tw(ts, T.missCard - 0.4, T.missCard, lin); }
+  if (ts >= T.sm3 - 0.4 && ts < T.rule) bOp = 0.5 * tw(ts, T.sm3 - 0.4, T.sm3) * (1 - tw(ts, T.contact, T.contact + 0.3));
+  if (ts >= T.rule) { aP = 1; aOp = tw(ts, T.rule + 0.3, T.rule + 0.8); }
+  const lw = 4.5 * Math.sqrt(z);
+  setLine($('pA'), CP, A, aP, aOp, lw);
+  setLine($('pB'), CP, B, 1, bOp, lw * 0.85);
+
+  // 空当（反转段和常见错误）
+  const gv = Math.max(vis(ts, 13.0, 14.7, 0.4, 0.3), vis(ts, T.land3 - 0.1, T.rule, 0.2, 0.3));
+  const gbd = $('gapBand');
+  gbd.setAttribute('cx', X(G[0] + 0.15)); gbd.setAttribute('cy', Y(G[1]));
+  gbd.setAttribute('rx', 0.75 * CAM.s); gbd.setAttribute('ry', 0.95 * CAM.s);
+  gbd.setAttribute('opacity', gv); gbd.setAttribute('stroke-width', 2.5 * Math.sqrt(z));
+  gbd.setAttribute('stroke-dasharray', `${8 * z} ${8 * z}`);
+
+  // 常见错误：我扑过去还差的一段（橙色虚线）
+  const lv = vis(ts, T.land3, T.rule, 0.15, 0.25);
+  setSeg($('lunge'), X(me.p[0]), Y(me.p[1]), X(G[0]), Y(G[1]), lv, 4 * Math.sqrt(z));
+  $('lunge').setAttribute('stroke-dasharray', `${2 * z} ${11 * z}`);
+
+  // 场景里的小标签：每次最多两个
+  if (!inLoop) {
+    const early = ts < 20;
+    placeLabel('small', ts, early ? 6.8 : T.mid[0] + 0.5, early ? T.mechEnd - 0.2 : T.mid[1] - 0.1, X(WA[1][0]) + 30 * z, Y(WA[1][1]) + 6 * z, 'l');
+    placeLabel('reach', ts, 7.3, T.mechEnd - 0.2, X(PA0[0] - RR) - 10 * z, Y(PA0[1]) - 20 * z, 'r');
+    placeLabel('big', ts, 12.2, 14.6, X(2.15), Y(2.05), 'c');
+    placeLabel('gap', ts, early ? 13.1 : T.land3 + 0.05, early ? 14.6 : T.rule, X(G[0] + 0.15), Y(G[1]) + 70 * z, 'c');
+    placeLabel('low', ts, T.hit1 + 0.1, T.hit1 + 2.2, X(DS2[0]) + 34 * z, Y(DS2[1]) - 6 * z, 'l');
+    placeLabel('attack', ts, T.liftLand - 0.1, T.mid[1] - 0.1, X(PL2[0]) + 40 * z, Y(PL2[1]) - 6 * z, 'l');
+    placeLabel('cross', ts, T.contact - 0.05, T.rule, X(DC2[0]) - 30 * z, Y(DC2[1]) - 34 * z, 'r');
+  } else hideLabels();
+
+  // 选项圈（A 对）
+  for (const [i, [k]] of OPTS.entries()) {
+    const o = opts[k], t0 = T.opt[i];
+    const sc = ts < t0 ? 0 : easeOutBack(clamp01((ts - t0) / 0.3));
+    let oo = ts < t0 ? 0 : Math.min(1, (ts - t0) / 0.15);
+    if (ts >= 5.0 && ts < T.reveal) oo *= lerp(1, 0.25, tw(ts, 5.0, 5.4));
+    oo *= 1 - tw(ts, 18.2, 18.6);
+    const right = k === 'A', rv2 = ts >= T.reveal;
+    const col = rv2 ? (right ? LIME : WARM) : PALE;
+    if (rv2 && !right) oo *= 0.6;
+    const pop = rv2 && right ? 1 + 0.25 * (1 - tw(ts, T.reveal, T.reveal + 0.4)) : 1;
+    o.ring.setAttribute('stroke', col);
+    o.ring.setAttribute('stroke-dasharray', rv2 && right ? 'none' : '6 5');
+    o.ring.setAttribute('stroke-width', rv2 && right ? 4 : 3);
+    o.ring.setAttribute('filter', rv2 && right ? 'url(#g1)' : 'none');
+    o.txt.setAttribute('fill', col);
+    o.g.setAttribute('transform', `translate(${X(o.p[0])},${Y(o.p[1])}) scale(${Math.max(0.001, sc * pop * z)})`);
+    o.g.setAttribute('opacity', oo);
+  }
+  // 勾和叉
+  showMark(M.okA, X(A[0]) + 34 * z, Y(A[1]) + 2 * z, ts, T.reveal, 17.9);
+  showMark(M.noB, X(B[0]) - 30 * z, Y(B[1]) - 22 * z, ts, T.reveal + 0.07, 17.9);
+  showMark(M.noC, X(C[0]) - 34 * z, Y(C[1]) + 4 * z, ts, T.reveal + 0.13, 17.9);
+  showMark(M.ok1, X(PL2[0]) - 40 * z, Y(PL2[1]) - 30 * z, ts, T.liftLand, T.mid[1] - 0.1);
+  showMark(M.miss, X(G[0]) - 4 * z, Y(G[1]) - 44 * z, ts, T.land3 + 0.1, T.rule - 0.2);
+  pulse($('pulse1'), LT, ts, T.liftLand);
+  pulse($('pulse2'), G, ts, T.land3);
+
+  drawShuttle('sh1', shuttle1, ts);
+  drawShuttle('sh2', shuttle2, ts);
+  renderImpact(ts, shuttle1, inLoop ? -1 : t);   // 冲击效果（JSON 没有 impact 时什么都不画）
+
+  renderText(t, CAP_TOP);
+};
+</script>
+</body></html>

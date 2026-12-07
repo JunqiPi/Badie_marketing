@@ -1,0 +1,167 @@
+{
+  "_note": "战术题 #11（单打进攻）。说明见 singles-smash-follow.md。时间以中文母版为准，四种语言共用；只换字。**词** = 荧光绿重点词，\\n = 换行。音乐和前几集同一套参数（同一条时间网格）。",
+  "duration": 38.0,
+  "fps": 30,
+  "music": {
+    "bpm": 120,
+    "key": "A",
+    "first_downbeat": 1.0,
+    "drop": 3.0,
+    "full": 15.0,
+    "resolve": 31.0,
+    "tail": 36.3,
+    "dips": [[2.4, 3.0], [14.2, 15.0], [30.4, 31.0]]
+  },
+  "sfx": {
+    "transition": 3.0,
+    "reveal": 15.0,
+    "miss": 30.042,
+    "rule": 31.0
+  },
+  "sheet": [1.6, 4.2, 6.9, 9.5, 13.6, 16.0, 17.8, 21.2, 22.6, 24.0, 30.4, 33.0],
+  "subs": [
+    [0.5, 3.0, "hook"],
+    [3.0, 7.0, "analogy"],
+    [7.0, 11.0, "mechanism"],
+    [11.0, 15.0, "reversal"],
+    [15.0, 19.0, "answer"],
+    [19.0, 23.0, "ready"],
+    [23.0, 27.0, "middle"],
+    [27.0, 31.0, "miss"],
+    [34.7, 37.8, "cta"]
+  ],
+  "cards": [
+    [3.0, 5.6, "c1"],
+    [15.0, 16.6, "c2"],
+    [27.0, 28.8, "c3"],
+    [31.0, 36.3, "c4"]
+  ],
+  "impact": {
+    "_note": "冲击效果：开头杀球白光+啪、他接杀停 2 帧+轻震；演示（慢放）杀球、他挡网、我在网前高处接到、推球落地；常见错误杀球（gain 0.4，压真峰值）、他挡网、我低手挑（不出声，已有 miss）。",
+    "events": [
+      {"type": "smash", "at": 0.0, "p": [1.75, 4.65], "h": 2.8, "dur": 0.346},
+      {"type": "block", "at": 0.346, "p": [1.88, -3.2], "h": 0.97, "stop": true, "shake": true},
+      {"type": "smash", "at": 19.9, "p": [1.75, 4.65], "h": 2.8, "dur": 0.692},
+      {"type": "block", "at": 20.592, "p": [1.88, -3.2], "h": 0.97, "slow": true},
+      {"type": "block", "at": 22.177, "p": [1.666, 0.5], "h": 1.15, "slow": true},
+      {"type": "land", "at": 23.377, "p": [-1.6, -4.3], "h": 0, "slow": true, "gain": 0.7},
+      {"type": "smash", "at": 28.6, "p": [1.75, 4.65], "h": 2.8, "dur": 0.346, "gain": 0.4},
+      {"type": "block", "at": 28.946, "p": [1.88, -3.2], "h": 0.97},
+      {"type": "block", "at": 30.042, "p": [1.625, 1.21], "h": 0.15, "quiet": true}
+    ]
+  },
+  "text": {
+    "zh": {
+      "font": "zh",
+      "series": "SINGLES · ATTACK · #11",
+      "title": "杀完直线，下一步**往哪走**？",
+      "titleBig": "杀完直线，\n下一步**往哪走**？",
+      "tag": "单打",
+      "hook": "选 **A、B 还是 C**？",
+      "analogy": "杀球最快，\n他只来得及**挡一下**",
+      "mechanism": "杀哪边，\n他多半就**挡回哪边**",
+      "reversal": "先回中间站好，\n再上就**来不及**",
+      "answer": "落地就**往前跟**，\n顺着杀球那条线",
+      "ready": "他一挡过来，\n你已经**在网前**",
+      "middle": "在高处就接到，\n**继续进攻**",
+      "miss": "赶到时球已经很低，\n只能**挑起来**",
+      "cta": "测测你的水平 → **主页链接**",
+      "c1": ["WHAT COMES BACK", "他会怎么回？"],
+      "c2": ["THE ANSWER", "答案：**A**"],
+      "c3": ["COMMON MISTAKE", "先回中间呢？"],
+      "c4": ["THE RULE", "杀完别停，\n杀哪儿就**往哪儿跟**"],
+      "labels": {
+        "fast": "最快",
+        "common": "最常见",
+        "stop": "停一下",
+        "late": "来不及",
+        "high": "高点",
+        "lift": "只能挑"
+      }
+    },
+    "ja": {
+      "font": "ja",
+      "series": "SINGLES · ATTACK · #11",
+      "title": "ストレートにスマッシュ、次は**どこへ**？",
+      "titleBig": "ストレートにスマッシュ、\n次は**どこへ**？",
+      "tag": "シングルス",
+      "hook": "**A・B・C**、どれ？",
+      "analogy": "スマッシュは速い。\n**ブロック**が精一杯",
+      "mechanism": "ブロックは\n**同じコース**に来やすい",
+      "reversal": "真ん中で止まると\n**間に合わない**",
+      "answer": "着地したら\n打ったコースへ**詰める**",
+      "ready": "ブロックが来る前に\n**ネット前**へ",
+      "middle": "高い打点で取れて、\n**攻め続けられる**",
+      "miss": "球が低くなって、\n**上げるしかない**",
+      "cta": "レベル診断→**プロフのリンク**",
+      "c1": ["WHAT COMES BACK", "相手の返球は？"],
+      "c2": ["THE ANSWER", "正解：**A**"],
+      "c3": ["COMMON MISTAKE", "中央に戻る？"],
+      "c4": ["THE RULE", "スマッシュ後は止まらず、\n**打ったコースへ詰める**"],
+      "labels": {
+        "fast": "最速",
+        "common": "一番多い",
+        "stop": "止まる",
+        "late": "間に合わない",
+        "high": "高い打点",
+        "lift": "上げるだけ"
+      }
+    },
+    "ko": {
+      "font": "ko",
+      "series": "SINGLES · ATTACK · #11",
+      "title": "직선 스매시 후, **어디로** 갈까?",
+      "titleBig": "직선 스매시 후,\n**어디로** 갈까?",
+      "tag": "단식",
+      "hook": "**A, B, C** 중에 뭐예요?",
+      "analogy": "스매시는 제일 빠른 공.\n상대는 **막기 바빠요**",
+      "mechanism": "스매시한 코스로\n**막아 오는** 경우가 많아요",
+      "reversal": "가운데로 돌아가 멈추면\n**늦어요**",
+      "answer": "착지하자마자\n친 코스를 따라 **앞으로**",
+      "ready": "상대가 막아 올 때\n이미 **네트 앞**이에요",
+      "middle": "높은 타점에서 잡고\n**계속 공격**",
+      "miss": "도착하면 공이 낮아서\n**올려 줄 수밖에 없어요**",
+      "cta": "레벨 테스트는 **프로필 링크**에서",
+      "c1": ["WHAT COMES BACK", "상대는 뭘로 받을까?"],
+      "c2": ["THE ANSWER", "정답: **A**"],
+      "c3": ["COMMON MISTAKE", "가운데로 돌아가면?"],
+      "c4": ["THE RULE", "스매시 후 멈추지 말고\n**친 코스로 따라가기**"],
+      "labels": {
+        "fast": "가장 빠름",
+        "common": "제일 흔함",
+        "stop": "멈춤",
+        "late": "늦어요",
+        "high": "높은 타점",
+        "lift": "올릴 수밖에"
+      }
+    },
+    "en": {
+      "font": "en",
+      "series": "SINGLES · ATTACK · #11",
+      "title": "You smash straight. Where do you **go next**?",
+      "titleBig": "You smash straight.\nWhere do you **go next**?",
+      "tag": "SINGLES",
+      "hook": "**A, B or C?**",
+      "analogy": "Smashes are fast:\nhe barely has time to **block**",
+      "mechanism": "His block usually comes\n**down the same line**",
+      "reversal": "Reset to the middle first,\nand you're **too late**",
+      "answer": "Land and **follow it in**,\nalong your smash line",
+      "ready": "He blocks, and you're\n**already at the net**",
+      "middle": "You take it high.\n**Still your attack**",
+      "miss": "You get there late.\nAll you can do is **lift**",
+      "cta": "Find your level → **link in bio**",
+      "c1": ["WHAT COMES BACK", "What can he do?"],
+      "c2": ["THE ANSWER", "Answer: **A**"],
+      "c3": ["COMMON MISTAKE", "Back to the middle?"],
+      "c4": ["THE RULE", "Don't stop after a smash.\n**Follow it down the line**"],
+      "labels": {
+        "fast": "fastest",
+        "common": "most common",
+        "stop": "stops",
+        "late": "too late",
+        "high": "taken high",
+        "lift": "has to lift"
+      }
+    }
+  }
+}

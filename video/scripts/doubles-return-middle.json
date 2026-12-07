@@ -1,0 +1,170 @@
+{
+  "_note": "战术题 #12（双打前场，接短发球）。说明见 doubles-return-middle.md。时间以中文母版为准，四种语言共用；只换字。**词** = 荧光绿重点词，\n = 换行。音乐和 #01、#02、#06、#08、#09 同一套参数（同一条时间网格）。",
+  "duration": 38.0,
+  "fps": 30,
+  "music": {
+    "bpm": 120,
+    "key": "A",
+    "first_downbeat": 1.0,
+    "drop": 3.0,
+    "full": 15.0,
+    "resolve": 31.0,
+    "tail": 36.3,
+    "dips": [
+      [2.4, 3.0],
+      [14.2, 15.0],
+      [30.4, 31.0]
+    ]
+  },
+  "sfx": {
+    "transition": 3.0,
+    "reveal": 15.0,
+    "miss": 30.555,
+    "rule": 31.0
+  },
+  "sheet": [1.6, 4.2, 7.0, 9.4, 13.5, 16.0, 20.4, 21.6, 24.6, 29.9, 30.7, 33.0],
+  "subs": [
+    [0.5, 3.0, "hook"],
+    [3.0, 7.0, "analogy"],
+    [7.0, 11.0, "mechanism"],
+    [11.0, 15.0, "reversal"],
+    [15.0, 19.0, "answer"],
+    [19.0, 23.0, "ready"],
+    [23.0, 27.0, "middle"],
+    [27.0, 31.0, "miss"],
+    [34.7, 37.8, "cta"]
+  ],
+  "cards": [
+    [3.0, 5.6, "c1"],
+    [15.0, 16.6, "c2"],
+    [27.0, 28.8, "c3"],
+    [31.0, 36.3, "c4"]
+  ],
+  "text": {
+    "zh": {
+      "font": "zh",
+      "series": "DOUBLES · FRONT COURT · #12",
+      "title": "接短发球拿不准，回哪里**最稳**？",
+      "titleBig": "接短发球拿不准，\n回哪里**最稳**？",
+      "tag": "双打",
+      "hook": "选 **A、B 还是 C**？",
+      "analogy": "球回到中路和边上，\n他能打的**角度**一样吗？",
+      "mechanism": "从中路回来，**角度小**，\n我们一步就**够得着**",
+      "reversal": "到了边上，**角度一下打开**，\n我们俩都得往一边挪",
+      "answer": "平平地搓过网，打到**中路**",
+      "ready": "球过网就往下掉，\n他只能**低手**接",
+      "middle": "他回什么，\n我们**一步**就够得着",
+      "miss": "不够贴线，\n他反而能**勾对角**",
+      "cta": "测测你的水平 → **主页链接**",
+      "c1": ["HOW WIDE CAN HE GO", "中路 vs 边线"],
+      "c2": ["THE ANSWER", "答案：**A**"],
+      "c3": ["COMMON MISTAKE", "打到边线呢？"],
+      "c4": ["THE RULE", "接短发球拿不准，\n就**平搓中路**"],
+      "labels": {
+        "small": "角度小",
+        "reach": "一步够得着",
+        "big": "角度大",
+        "gap": "空当",
+        "low": "只能低手接",
+        "attack": "轮到我们打",
+        "cross": "勾对角"
+      }
+    },
+    "ja": {
+      "font": "ja",
+      "series": "DOUBLES · FRONT COURT · #12",
+      "title": "短いサーブのレシーブ、迷ったら**どこ**？",
+      "titleBig": "短いサーブのレシーブ、\n迷ったら**どこ**？",
+      "tag": "ダブルス",
+      "hook": "**A・B・C**、どれ？",
+      "analogy": "真ん中とサイド、\n返せる**角度**は同じ？",
+      "mechanism": "真ん中からは\n**角度が小さい**",
+      "reversal": "サイドからは\n**角度が大きい**",
+      "answer": "**真ん中**へ、低く平らに",
+      "ready": "すぐ沈むから、\n**下から**取るしかない",
+      "middle": "何を返されても\n**一歩**で届く",
+      "miss": "甘いと、\n**クロス**に振られる",
+      "cta": "レベル診断→**プロフのリンク**",
+      "c1": ["HOW WIDE CAN HE GO", "真ん中 vs サイド"],
+      "c2": ["THE ANSWER", "正解：**A**"],
+      "c3": ["COMMON MISTAKE", "サイドなら？"],
+      "c4": ["THE RULE", "迷ったら\n**真ん中へ平らに**"],
+      "labels": {
+        "small": "角度が小さい",
+        "reach": "一歩で届く",
+        "big": "角度が大きい",
+        "gap": "空き",
+        "low": "下から取る",
+        "attack": "こっちの攻撃",
+        "cross": "クロス"
+      }
+    },
+    "ko": {
+      "font": "ko",
+      "series": "DOUBLES · FRONT COURT · #12",
+      "title": "짧은 서브 리시브, 애매하면 **어디로**?",
+      "titleBig": "짧은 서브 리시브,\n애매하면 **어디로**?",
+      "tag": "복식",
+      "hook": "**A, B, C** 중에 뭐예요?",
+      "analogy": "가운데랑 사이드,\n칠 수 있는 **각도**가 같을까요?",
+      "mechanism": "가운데서는 **각도가 작아서**,\n한 발이면 **닿아요**",
+      "reversal": "사이드에서는 **각도가 확 열려서**,\n둘 다 한쪽으로 움직여야 해요",
+      "answer": "네트 앞 **가운데로**, 낮고 평평하게",
+      "ready": "넘어오자마자 떨어져서\n**아래에서만** 받을 수 있어요",
+      "middle": "뭘 보내도\n**한 발**이면 닿아요",
+      "miss": "라인에 딱 안 붙으면\n상대가 **대각**으로 빼요",
+      "cta": "레벨 테스트는 **프로필 링크**에서",
+      "c1": ["HOW WIDE CAN HE GO", "가운데 vs 사이드"],
+      "c2": ["THE ANSWER", "정답: **A**"],
+      "c3": ["COMMON MISTAKE", "사이드로 보내면?"],
+      "c4": ["THE RULE", "리시브가 애매하면\n**가운데로 평평하게**"],
+      "labels": {
+        "small": "각도 작음",
+        "reach": "한 발",
+        "big": "각도 큼",
+        "gap": "빈 곳",
+        "low": "아래에서만",
+        "attack": "우리 공격",
+        "cross": "대각"
+      }
+    },
+    "en": {
+      "font": "en",
+      "series": "DOUBLES · FRONT COURT · #12",
+      "title": "Good short serve: where's the **safest** return?",
+      "titleBig": "Good short serve:\nwhere's the **safest** return?",
+      "tag": "DOUBLES",
+      "hook": "**A, B or C?**",
+      "analogy": "Middle vs sideline:\nhow much **angle** does he get?",
+      "mechanism": "From the middle,\nhis angles stay **small**",
+      "reversal": "From the sideline,\nthe angles **open up**",
+      "answer": "A flat net shot to the **middle**",
+      "ready": "It drops right after the net.\nHe has to take it **low**",
+      "middle": "Whatever he sends back,\nwe're **one step** away",
+      "miss": "Not tight to the line?\nHe goes **cross-court**",
+      "cta": "Find your level → **link in bio**",
+      "c1": ["HOW WIDE CAN HE GO", "Middle vs sideline"],
+      "c2": ["THE ANSWER", "Answer: **A**"],
+      "c3": ["COMMON MISTAKE", "Go for the line?"],
+      "c4": ["THE RULE", "When in doubt,\n**flat to the middle**"],
+      "labels": {
+        "small": "small angle",
+        "reach": "one step",
+        "big": "wide angle",
+        "gap": "gap",
+        "low": "low only",
+        "attack": "our attack",
+        "cross": "cross-court"
+      }
+    }
+  },
+  "impact": {
+    "events": [
+      {"type": "block", "at": 19.6, "p": [0.35, 0.8], "h": 1.2, "slow": true, "gain": 0.7},
+      {"type": "block", "at": 20.536, "p": [0.086, -1.444], "h": 0.53, "slow": true},
+      {"type": "block", "at": 29.273, "p": [0.35, 0.8], "h": 1.2, "gain": 0.7},
+      {"type": "block", "at": 29.755, "p": [2.135, -1.92], "h": 0.68, "stop": true, "shake": true},
+      {"type": "land", "at": 30.555, "p": [-2.45, 1.15], "h": 0, "shake": true, "quiet": true}
+    ]
+  }
+}
