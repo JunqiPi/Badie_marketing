@@ -1,0 +1,167 @@
+{
+  "_note": "战术题 #13（单打进攻）。说明见 singles-follow-push.md。时间以中文母版为准，四种语言共用；只换字。**词** = 荧光绿重点词，\\n = 换行。音乐和前几集同一套参数（同一条时间网格）。",
+  "duration": 38.0,
+  "fps": 30,
+  "music": {
+    "bpm": 120,
+    "key": "A",
+    "first_downbeat": 1.0,
+    "drop": 3.0,
+    "full": 15.0,
+    "resolve": 31.0,
+    "tail": 36.3,
+    "dips": [[2.4, 3.0], [14.2, 15.0], [30.4, 31.0]]
+  },
+  "sfx": {
+    "transition": 3.0,
+    "reveal": 15.0,
+    "miss": 30.191,
+    "rule": 31.0
+  },
+  "sheet": [1.6, 4.2, 6.9, 9.5, 13.6, 16.0, 17.8, 21.0, 22.9, 24.0, 30.3, 33.0],
+  "subs": [
+    [1.0, 2.75, "hook"],
+    [3.0, 7.0, "analogy"],
+    [7.0, 11.0, "mechanism"],
+    [11.0, 15.0, "reversal"],
+    [15.0, 19.0, "answer"],
+    [19.0, 23.0, "ready"],
+    [23.0, 27.0, "middle"],
+    [27.0, 31.0, "miss"],
+    [34.7, 37.8, "cta"]
+  ],
+  "cards": [
+    [3.0, 5.6, "c1"],
+    [15.0, 16.6, "c2"],
+    [27.0, 28.8, "c3"],
+    [31.0, 36.3, "c4"]
+  ],
+  "impact": {
+    "_note": "冲击效果：开头杀球白光+啪、他接杀停 2 帧+轻震；演示（慢放）他挡网、我推直线、推球落地；常见错误他挡网、我推斜线、他一步截住（停 2 帧+轻震）、落在我身后（不出声，已有 miss）。网前推球、挡网、截球都是轻的“嗒”。",
+    "events": [
+      {"type": "smash", "at": 0.0, "p": [1.75, 4.65], "h": 2.8, "dur": 0.346},
+      {"type": "block", "at": 0.346, "p": [1.88, -3.2], "h": 0.97, "stop": true, "shake": true},
+      {"type": "block", "at": 19.9, "p": [1.88, -3.2], "h": 0.97, "slow": true},
+      {"type": "block", "at": 21.589, "p": [0.869, 0.4], "h": 1.1, "slow": true},
+      {"type": "land", "at": 22.689, "p": [2.15, -3.5], "h": 0, "slow": true, "gain": 0.7},
+      {"type": "block", "at": 28.6, "p": [1.88, -3.2], "h": 0.97},
+      {"type": "block", "at": 29.444, "p": [0.869, 0.4], "h": 1.1},
+      {"type": "block", "at": 29.741, "p": [-0.927, -2.0], "h": 1.06, "stop": true, "shake": true},
+      {"type": "land", "at": 30.191, "p": [-0.6, 2.3], "h": 0, "shake": true, "quiet": true}
+    ]
+  },
+  "text": {
+    "zh": {
+      "font": "zh",
+      "series": "SINGLES · ATTACK · #13",
+      "title": "杀上网，他挡到中间，**推哪边**？",
+      "titleBig": "杀上网，他挡到中间，\n**推哪边**？",
+      "tag": "单打",
+      "hook": "选 **A、B 还是 C**？",
+      "analogy": "他挡完站回中间，\n离两边**一样远**",
+      "mechanism": "推斜线，球从他**面前**过，\n一步就被截住",
+      "reversal": "你正往前冲，\n被截就**回不来**",
+      "answer": "推**直线**，\n推到他边线的空当",
+      "ready": "离他最远，\n也不从他**身前**过",
+      "middle": "他只能**跑过去救**，\n主动还在你手里",
+      "miss": "他一步就截住，\n球从你**身边**过去",
+      "cta": "测测你的水平 → **主页链接**",
+      "c1": ["WHERE IS HE", "他站在哪？"],
+      "c2": ["THE ANSWER", "答案：**A**"],
+      "c3": ["COMMON MISTAKE", "推斜线呢？"],
+      "c4": ["THE RULE", "杀上网拿到中路的球，\n推**直线边线**"],
+      "labels": {
+        "equal": "一样远",
+        "step": "一步",
+        "rush": "往前冲",
+        "behind": "身后",
+        "open": "空当",
+        "cut": "截住"
+      }
+    },
+    "ja": {
+      "font": "ja",
+      "series": "SINGLES · ATTACK · #13",
+      "title": "中央へのブロック、**どこに**プッシュ？",
+      "titleBig": "スマッシュ後、中央にブロック\n**どこに**プッシュ？",
+      "tag": "シングルス",
+      "hook": "**A・B・C**、どれ？",
+      "analogy": "相手は真ん中、\n両サイドまで**同じ距離**",
+      "mechanism": "クロスは**相手の前**を通る。\n一歩で届く",
+      "reversal": "前に詰めた勢いで、\n後ろに**戻れない**",
+      "answer": "**ストレート**に、\nサイドの空いた所へ",
+      "ready": "相手から一番遠く、\n**前を通らない**",
+      "middle": "相手は**走るしかない**。\n主導権はこっち",
+      "miss": "一歩で取られて、\n**後ろ**に返される",
+      "cta": "レベル診断→**プロフのリンク**",
+      "c1": ["WHERE IS HE", "相手はどこ？"],
+      "c2": ["THE ANSWER", "正解：**A**"],
+      "c3": ["COMMON MISTAKE", "クロスなら？"],
+      "c4": ["THE RULE", "スマッシュ後の中央の球は\n**ストレートのサイドへ**"],
+      "labels": {
+        "equal": "同じ距離",
+        "step": "一歩",
+        "rush": "前への勢い",
+        "behind": "後ろ",
+        "open": "空いた所",
+        "cut": "取られる"
+      }
+    },
+    "ko": {
+      "font": "ko",
+      "series": "SINGLES · ATTACK · #13",
+      "title": "스매시 후 가운데로 온 공, **어디로** 푸시?",
+      "titleBig": "스매시 후 가운데로 온 공,\n**어디로** 푸시?",
+      "tag": "단식",
+      "hook": "**A, B, C** 중에 뭐예요?",
+      "analogy": "상대는 가운데로 돌아와서\n양쪽까지 **거리가 같아요**",
+      "mechanism": "대각 푸시는 상대 **앞**을 지나가요.\n한 발이면 잡혀요",
+      "reversal": "앞으로 달려드는 중이라\n잡히면 **돌아갈 수 없어요**",
+      "answer": "**직선**으로,\n상대 사이드의 빈 곳으로",
+      "ready": "상대에게서 제일 멀고\n**앞을 지나가지 않아요**",
+      "middle": "상대는 **뛰어가서 받기 바빠요**\n주도권은 여전히 내 쪽",
+      "miss": "한 발로 잡혀서\n**내 뒤**로 넘어와요",
+      "cta": "레벨 테스트는 **프로필 링크**에서",
+      "c1": ["WHERE IS HE", "상대는 어디?"],
+      "c2": ["THE ANSWER", "정답: **A**"],
+      "c3": ["COMMON MISTAKE", "대각으로 밀면?"],
+      "c4": ["THE RULE", "스매시 후 가운데 공은\n**직선 사이드로 푸시**"],
+      "labels": {
+        "equal": "같은 거리",
+        "step": "한 발",
+        "rush": "앞으로 쏠림",
+        "behind": "뒤쪽",
+        "open": "빈 곳",
+        "cut": "잡힘"
+      }
+    },
+    "en": {
+      "font": "en",
+      "series": "SINGLES · ATTACK · #13",
+      "title": "He blocks to the middle. Where do you **push**?",
+      "titleBig": "You smash. He blocks to the middle.\nWhere do you **push it**?",
+      "tag": "SINGLES",
+      "hook": "**A, B or C?**",
+      "analogy": "He's in the middle,\n**equally far** from both sides",
+      "mechanism": "A cross push **passes by him**.\nOne step cuts it off",
+      "reversal": "Rushing in, you **can't get back**\nif he cuts it off",
+      "answer": "Push it **down the line**,\nto the open side",
+      "ready": "Farthest from him,\nand it **never passes by him**",
+      "middle": "He has to **run for it**.\nThe attack is still yours",
+      "miss": "One step, he cuts it off,\nand it goes **past you**",
+      "cta": "Find your level → **link in bio**",
+      "c1": ["WHERE IS HE", "Where is he?"],
+      "c2": ["THE ANSWER", "Answer: **A**"],
+      "c3": ["COMMON MISTAKE", "Push it cross?"],
+      "c4": ["THE RULE", "Smash, follow in, then\n**push it down the line**"],
+      "labels": {
+        "equal": "same distance",
+        "step": "one step",
+        "rush": "moving in",
+        "behind": "behind you",
+        "open": "open",
+        "cut": "cut off"
+      }
+    }
+  }
+}

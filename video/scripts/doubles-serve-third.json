@@ -1,0 +1,381 @@
+{
+  "_note": "战术题 #16（双打前场，发完短球的下一拍）。说明见 doubles-serve-third.md。时间以中文母版为准，四种语言共用；只换字。**词** = 荧光绿重点词，\n = 换行。音乐和 #01、#02、#06、#08、#09、#12 同一套参数（同一条时间网格）。",
+  "duration": 38.0,
+  "fps": 30,
+  "music": {
+    "bpm": 120,
+    "key": "A",
+    "first_downbeat": 1.0,
+    "drop": 3.0,
+    "full": 15.0,
+    "resolve": 31.0,
+    "tail": 36.3,
+    "dips": [
+      [
+        2.4,
+        3.0
+      ],
+      [
+        14.2,
+        15.0
+      ],
+      [
+        30.4,
+        31.0
+      ]
+    ]
+  },
+  "sfx": {
+    "transition": 3.0,
+    "reveal": 15.0,
+    "miss": 30.555,
+    "rule": 31.0
+  },
+  "sheet": [
+    1.6,
+    4.2,
+    8.2,
+    9.2,
+    13.5,
+    16.0,
+    17.6,
+    20.6,
+    25.9,
+    29.6,
+    30.7,
+    33.0
+  ],
+  "subs": [
+    [
+      0.5,
+      3.0,
+      "hook"
+    ],
+    [
+      3.0,
+      7.0,
+      "analogy"
+    ],
+    [
+      7.0,
+      11.0,
+      "mechanism"
+    ],
+    [
+      11.0,
+      15.0,
+      "reversal"
+    ],
+    [
+      15.0,
+      19.0,
+      "answer"
+    ],
+    [
+      19.0,
+      23.0,
+      "ready"
+    ],
+    [
+      23.0,
+      27.0,
+      "middle"
+    ],
+    [
+      27.0,
+      31.0,
+      "miss"
+    ],
+    [
+      34.7,
+      37.8,
+      "cta"
+    ]
+  ],
+  "cards": [
+    [
+      3.0,
+      5.6,
+      "c1"
+    ],
+    [
+      15.0,
+      16.6,
+      "c2"
+    ],
+    [
+      27.0,
+      28.8,
+      "c3"
+    ],
+    [
+      31.0,
+      36.3,
+      "c4"
+    ]
+  ],
+  "text": {
+    "zh": {
+      "font": "zh",
+      "series": "DOUBLES · FRONT COURT · #16",
+      "title": "发完短球，下一拍先防**哪**？",
+      "titleBig": "发完短球，\n下一拍先防**哪**？",
+      "tag": "双打",
+      "hook": "选 **A、B 还是 C**？",
+      "analogy": "他接发有三种球，\n哪种**最快**到你面前？",
+      "mechanism": "推和搓，**一拍就到**；\n挑高球，**飞得慢**",
+      "reversal": "挑高球，同伴**来得及**；\n你一退，**网前就空了**",
+      "answer": "发完就**举拍**，守住网前",
+      "ready": "他一推过来，\n举着拍子**一步就拦住**",
+      "middle": "慢的高球，\n交给后面的**同伴**",
+      "miss": "他轻轻一搓，\n你**够不着**",
+      "cta": "测测你的水平 → **主页链接**",
+      "c1": [
+        "WHICH ONE IS FASTEST",
+        "推、搓 vs 挑"
+      ],
+      "c2": [
+        "THE ANSWER",
+        "答案：**A**"
+      ],
+      "c3": [
+        "COMMON MISTAKE",
+        "发完往后退？"
+      ],
+      "c4": [
+        "THE RULE",
+        "发完短球，\n**举拍**先防最快的"
+      ],
+      "labels": {
+        "fast": "一拍就到",
+        "slow": "还在天上",
+        "mate": "同伴来得及",
+        "gap": "空当",
+        "block": "一步拦住",
+        "up": "举拍"
+      }
+    },
+    "ja": {
+      "font": "ja",
+      "series": "DOUBLES · FRONT COURT · #16",
+      "title": "ショートサーブの後、まず**どこ**を守る？",
+      "titleBig": "ショートサーブの後、\nまず**どこ**を守る？",
+      "tag": "ダブルス",
+      "hook": "**A・B・C**、どれ？",
+      "analogy": "返球は3つ。\n一番**速い**のは？",
+      "mechanism": "プッシュもヘアピンも**速い**\nロブは**遅い**",
+      "reversal": "ロブは**パートナー**\n下がると**前が空く**",
+      "answer": "**ラケットを上げて**\n前を守る",
+      "ready": "プッシュが来ても\n**一歩で止める**",
+      "middle": "ロブなら\n**パートナー**が間に合う",
+      "miss": "ネット前に落とされて\n**届かない**",
+      "cta": "レベル診断→**プロフのリンク**",
+      "c1": [
+        "WHICH ONE IS FASTEST",
+        "一番**速い**返球は？"
+      ],
+      "c2": [
+        "THE ANSWER",
+        "正解：**A**"
+      ],
+      "c3": [
+        "COMMON MISTAKE",
+        "下がったら？"
+      ],
+      "c4": [
+        "THE RULE",
+        "サーブの後は\n**ラケットを上げる**"
+      ],
+      "labels": {
+        "fast": "すぐ来る",
+        "slow": "まだ空中",
+        "mate": "間に合う",
+        "gap": "空き",
+        "block": "一歩で止める",
+        "up": "構える"
+      }
+    },
+    "ko": {
+      "font": "ko",
+      "series": "DOUBLES · FRONT COURT · #16",
+      "title": "짧은 서브 후, 먼저 **어디**를 막을까?",
+      "titleBig": "짧은 서브 후,\n먼저 **어디**를 막을까?",
+      "tag": "복식",
+      "hook": "**A, B, C** 중에 뭐예요?",
+      "analogy": "리시브는 세 가지,\n뭐가 제일 **빨리** 올까요?",
+      "mechanism": "푸시랑 헤어핀은 **바로 와요**,\n띄운 공은 **느려요**",
+      "reversal": "띄운 공은 **파트너**가 받고,\n뒤로 빠지면 **앞이 비어요**",
+      "answer": "바로 **라켓을 들고**\n네트 앞을 지켜요",
+      "ready": "푸시가 와도\n**한 발**이면 막아요",
+      "middle": "띄우면\n**파트너**가 충분히 받아요",
+      "miss": "살짝 떨어뜨리면\n**닿지 않아요**",
+      "cta": "레벨 테스트는 **프로필 링크**에서",
+      "c1": [
+        "WHICH ONE IS FASTEST",
+        "제일 **빠른** 공은?"
+      ],
+      "c2": [
+        "THE ANSWER",
+        "정답: **A**"
+      ],
+      "c3": [
+        "COMMON MISTAKE",
+        "뒤로 빠지면?"
+      ],
+      "c4": [
+        "THE RULE",
+        "짧은 서브 후엔\n**라켓부터 들기**"
+      ],
+      "labels": {
+        "fast": "바로 옴",
+        "slow": "아직 공중",
+        "mate": "파트너 몫",
+        "gap": "빈 곳",
+        "block": "한 발로 막기",
+        "up": "라켓 들기"
+      }
+    },
+    "en": {
+      "font": "en",
+      "series": "DOUBLES · FRONT COURT · #16",
+      "title": "After a short serve, what do you **guard** first?",
+      "titleBig": "After a short serve,\nwhat do you **guard** first?",
+      "tag": "DOUBLES",
+      "hook": "**A, B or C?**",
+      "analogy": "Three possible replies.\nWhich one gets to you **first**?",
+      "mechanism": "The push and net shot are **fast**.\nThe lift is **slow**",
+      "reversal": "Lifts are your **partner's**.\nStep back, the **net opens up**",
+      "answer": "Racket **up**, guard the net",
+      "ready": "He pushes it?\nOne step and it's **blocked**",
+      "middle": "He lifts it?\nYour **partner** has time",
+      "miss": "He just taps it over.\nYou **can't reach** it",
+      "cta": "Find your level → **link in bio**",
+      "c1": [
+        "WHICH ONE IS FASTEST",
+        "Push, net shot or lift"
+      ],
+      "c2": [
+        "THE ANSWER",
+        "Answer: **A**"
+      ],
+      "c3": [
+        "COMMON MISTAKE",
+        "Step back?"
+      ],
+      "c4": [
+        "THE RULE",
+        "Short serve?\n**Racket up**, guard the fast one"
+      ],
+      "labels": {
+        "fast": "fast",
+        "slow": "still flying",
+        "mate": "partner has time",
+        "gap": "gap",
+        "block": "blocked",
+        "up": "racket up"
+      }
+    }
+  },
+  "impact": {
+    "events": [
+      {
+        "type": "block",
+        "at": 7.6,
+        "p": [
+          -0.15,
+          -0.7
+        ],
+        "h": 1.3,
+        "slow": true,
+        "gain": 0.7
+      },
+      {
+        "type": "land",
+        "at": 8.8,
+        "p": [
+          -0.3,
+          1.15
+        ],
+        "h": 0,
+        "slow": true,
+        "gain": 0.5
+      },
+      {
+        "type": "block",
+        "at": 20.0,
+        "p": [
+          -0.15,
+          -0.7
+        ],
+        "h": 1.3,
+        "slow": true,
+        "gain": 0.7
+      },
+      {
+        "type": "block",
+        "at": 20.521,
+        "p": [
+          -0.893,
+          1.72
+        ],
+        "h": 1.67,
+        "slow": true
+      },
+      {
+        "type": "land",
+        "at": 21.321,
+        "p": [
+          0.6,
+          -2.5
+        ],
+        "h": 0,
+        "slow": true,
+        "gain": 0.6
+      },
+      {
+        "type": "block",
+        "at": 23.6,
+        "p": [
+          -0.15,
+          -0.7
+        ],
+        "h": 1.3,
+        "slow": true,
+        "gain": 0.6
+      },
+      {
+        "type": "block",
+        "at": 25.8,
+        "p": [
+          1.2,
+          4.5
+        ],
+        "h": 2.7,
+        "slow": true,
+        "gain": 0.5
+      },
+      {
+        "type": "block",
+        "at": 29.955,
+        "p": [
+          -0.15,
+          -0.7
+        ],
+        "h": 1.3,
+        "stop": true,
+        "shake": true
+      },
+      {
+        "type": "land",
+        "at": 30.555,
+        "p": [
+          -0.3,
+          1.15
+        ],
+        "h": 0,
+        "shake": true,
+        "quiet": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "_note": "战术题 #14（双打前场，边线放完网下一拍站哪）。说明见 doubles-net-recapture.md。时间以中文母版为准，四种语言共用；只换字。**词** = 荧光绿重点词，\n = 换行。音乐和 #01、#02、#06、#08、#09、#10 同一套参数（同一条时间网格）。",
+  "duration": 38.0,
+  "fps": 30,
+  "music": {
+    "bpm": 120,
+    "key": "A",
+    "first_downbeat": 1.0,
+    "drop": 3.0,
+    "full": 15.0,
+    "resolve": 31.0,
+    "tail": 36.3,
+    "dips": [
+      [2.4, 3.0],
+      [14.2, 15.0],
+      [30.4, 31.0]
+    ]
+  },
+  "sfx": {
+    "transition": 3.0,
+    "reveal": 15.0,
+    "miss": 30.555,
+    "rule": 31.0
+  },
+  "sheet": [1.6, 4.2, 8.4, 9.8, 13.5, 16.0, 21.2, 22.8, 24.5, 30.1, 30.8, 33.0],
+  "subs": [
+    [0.5, 3.0, "hook"],
+    [3.0, 7.0, "analogy"],
+    [7.0, 11.0, "mechanism"],
+    [11.0, 15.0, "reversal"],
+    [15.0, 19.0, "answer"],
+    [19.0, 23.0, "ready"],
+    [23.0, 27.0, "middle"],
+    [27.0, 31.0, "miss"],
+    [34.7, 37.8, "cta"]
+  ],
+  "cards": [
+    [3.0, 5.6, "c1"],
+    [15.0, 16.6, "c2"],
+    [27.0, 28.8, "c3"],
+    [31.0, 36.3, "c4"]
+  ],
+  "text": {
+    "zh": {
+      "font": "zh",
+      "series": "DOUBLES · FRONT COURT · #14",
+      "title": "边线放完网，下一拍**站哪**？",
+      "titleBig": "边线放完网，\n下一拍**站哪**？",
+      "tag": "双打",
+      "hook": "选 **A、B 还是 C**？",
+      "analogy": "我在边线网前，\n同伴在**中场中间**",
+      "mechanism": "他回**直线**最快，\n正好到我面前",
+      "reversal": "斜线、中路有**同伴**，\n挑高了来得及转",
+      "answer": "留在边线，**举拍守直线**",
+      "ready": "放完网，\n拍子**马上举起来**",
+      "middle": "他一回直线，\n我**直接扑下去**",
+      "miss": "刚往中间跑，\n他就**放回边线**",
+      "cta": "测测你的水平 → **主页链接**",
+      "c1": ["HIS NEXT SHOT", "他下一拍回哪？"],
+      "c2": ["THE ANSWER", "答案：**A**"],
+      "c3": ["COMMON MISTAKE", "跑回中间呢？"],
+      "c4": ["THE RULE", "边线放完网，\n**举拍守直线**"],
+      "labels": {
+        "partner": "同伴",
+        "fast": "最快",
+        "cover": "同伴接",
+        "high": "高球，来得及",
+        "up": "举拍",
+        "kill": "扑下去",
+        "gap": "空当",
+        "late": "来不及"
+      }
+    },
+    "ja": {
+      "font": "ja",
+      "series": "DOUBLES · FRONT COURT · #14",
+      "title": "サイドでヘアピン、次は**どこに立つ**？",
+      "titleBig": "サイドでヘアピン、\n次は**どこに立つ**？",
+      "tag": "ダブルス",
+      "hook": "**A・B・C**、どれ？",
+      "analogy": "自分はサイド、\nパートナーは**中央**",
+      "mechanism": "**ストレート**が最速で、\n自分の目の前",
+      "reversal": "クロスと真ん中は\n**パートナー**が取る",
+      "answer": "サイドに残って\n**ストレートを待つ**",
+      "ready": "打ったらすぐ\n**ラケットを上げる**",
+      "middle": "ストレートに来たら\n**そのまま叩く**",
+      "miss": "真ん中に戻ると\n**ストレートが空く**",
+      "cta": "レベル診断→**プロフのリンク**",
+      "c1": ["HIS NEXT SHOT", "相手の次の返球は？"],
+      "c2": ["THE ANSWER", "正解：**A**"],
+      "c3": ["COMMON MISTAKE", "中央に戻る？"],
+      "c4": ["THE RULE", "サイドでヘアピンしたら\n**戻らずストレート待ち**"],
+      "labels": {
+        "partner": "パートナー",
+        "fast": "最速",
+        "cover": "パートナー",
+        "high": "ロブは間に合う",
+        "up": "構える",
+        "kill": "叩く",
+        "gap": "空き",
+        "late": "間に合わない"
+      }
+    },
+    "ko": {
+      "font": "ko",
+      "series": "DOUBLES · FRONT COURT · #14",
+      "title": "사이드에서 헤어핀, 다음엔 **어디에** 서요?",
+      "titleBig": "사이드에서 헤어핀 친 뒤\n**어디에** 서야 할까요?",
+      "tag": "복식",
+      "hook": "**A, B, C** 중에 뭐예요?",
+      "analogy": "나는 사이드 네트 앞,\n파트너는 **중앙**에",
+      "mechanism": "**직선** 리턴이 제일 빨라요,\n바로 내 앞으로 와요",
+      "reversal": "대각, 가운데는 **파트너**가,\n띄우면 시간이 있어요",
+      "answer": "사이드에 남아서\n**직선을 지켜요**",
+      "ready": "치자마자\n**라켓을 바로 들어요**",
+      "middle": "직선으로 오면\n**바로 내리쳐요**",
+      "miss": "가운데로 돌아가면\n**직선이 비어요**",
+      "cta": "레벨 테스트는 **프로필 링크**에서",
+      "c1": ["HIS NEXT SHOT", "다음 리턴은 어디로?"],
+      "c2": ["THE ANSWER", "정답: **A**"],
+      "c3": ["COMMON MISTAKE", "가운데로 돌아가면?"],
+      "c4": ["THE RULE", "사이드 헤어핀 뒤엔\n**라켓 들고 직선**"],
+      "labels": {
+        "partner": "파트너",
+        "fast": "제일 빠름",
+        "cover": "파트너",
+        "high": "띄우면 여유",
+        "up": "라켓 들기",
+        "kill": "내리치기",
+        "gap": "빈 곳",
+        "late": "늦음"
+      }
+    },
+    "en": {
+      "font": "en",
+      "series": "DOUBLES · FRONT COURT · #14",
+      "title": "Net shot from the sideline. **Now where?**",
+      "titleBig": "Net shot from the sideline.\n**Where do you stand now?**",
+      "tag": "DOUBLES",
+      "hook": "**A, B or C?**",
+      "analogy": "You're at the sideline,\nyour partner **mid-court**",
+      "mechanism": "The **straight** reply is fastest,\nright where you are",
+      "reversal": "Cross, middle: **partner's ball**.\nLifts give you time",
+      "answer": "Stay on the sideline.\n**Cover the straight reply**",
+      "ready": "Right after your shot,\nget your **racket up**",
+      "middle": "He goes straight?\nYou **kill it** at the net",
+      "miss": "You leave the sideline.\nHe goes **straight**. Too late",
+      "cta": "Find your level → **link in bio**",
+      "c1": ["HIS NEXT SHOT", "Where's his reply?"],
+      "c2": ["THE ANSWER", "Answer: **A**"],
+      "c3": ["COMMON MISTAKE", "Back to the middle?"],
+      "c4": ["THE RULE", "Net shot from the sideline?\n**Stay. Cover straight**"],
+      "labels": {
+        "partner": "partner",
+        "fast": "fastest",
+        "cover": "partner's",
+        "high": "high = time",
+        "up": "racket up",
+        "kill": "kill",
+        "gap": "gap",
+        "late": "too late"
+      }
+    }
+  },
+  "impact": {
+    "events": [
+      {"type": "block", "at": 7.6, "p": [2.33, -0.5], "h": 0.4, "slow": true, "gain": 0.6},
+      {"type": "land", "at": 9.6, "p": [-2.0, 0.6], "h": 0, "slow": true, "gain": 0.5},
+      {"type": "block", "at": 20.6, "p": [2.4, 0.3], "h": 0.5, "slow": true, "gain": 0.6},
+      {"type": "block", "at": 22.1, "p": [2.33, -0.5], "h": 0.4, "slow": true, "gain": 0.6},
+      {"type": "block", "at": 22.698, "p": [2.435, 0.15], "h": 1.5, "slow": true, "gain": 0.8},
+      {"type": "land", "at": 23.098, "p": [1.25, -1.55], "h": 0, "slow": true, "gain": 0.6},
+      {"type": "block", "at": 29.205, "p": [2.4, 0.3], "h": 0.5, "gain": 0.6},
+      {"type": "block", "at": 29.955, "p": [2.33, -0.5], "h": 0.4, "stop": true, "gain": 0.7},
+      {"type": "land", "at": 30.555, "p": [2.5, 0.55], "h": 0, "shake": true, "quiet": true}
+    ]
+  }
+}
