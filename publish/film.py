@@ -2,7 +2,8 @@
 
 - 只有 "approved": true 才排（用户回“发”之后才改成 true）。
 - 成片在本仓库的 Release 里（公开网址，Buffer 从那里取）。
-- 已经排过同样文字的平台会跳过，可以重跑。
+- 已经排过的平台（film.json 里有 "scheduled"，或 Buffer 里有同样文字）会跳过，可以重跑。
+- Instagram 第一条评论：Buffer 免费版不能带，发出后用浏览器补（commentByHand）。
 """
 import json
 import os
@@ -18,7 +19,7 @@ F = json.loads((Path(__file__).resolve().parent.parent / "content/film.json").re
 
 def meta(service, e, assets):
     if service == "instagram":
-        return {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True, "firstComment": e["firstComment"]}}
+        return {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}
     if service == "youtube":
         return {"youtube": {"type": "short", "title": e["title"], "categoryId": "17", "madeForKids": False, "isAiGenerated": True}}
     return {"threads": {"topic": e["topic"], "thread": [{"text": e["text"], "assets": assets}, {"text": e["reply"], "assets": []}]}}
@@ -32,6 +33,9 @@ def main():
     for c in buffer.channels():
         e = F.get(c["service"])
         if not e:
+            continue
+        if e.get("scheduled"):
+            print(f"::notice title={c['service']}::已经排过了（{e['scheduled']}），跳过")
             continue
         url = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/{F['tag']}/{e['file']}"
         try:
