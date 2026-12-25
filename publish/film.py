@@ -3,6 +3,7 @@
 - 只有 "approved": true 才排（用户回“发”之后才改成 true）。
 - 成片在本仓库的 Release 里（公开网址，Buffer 从那里取）。
 - 已经排过的平台（film.json 里有 "scheduled"，或 Buffer 里有同样文字）会跳过，可以重跑。
+- 改时间：把旧编号从 "scheduled" 移到 "replace"，会先删旧排期再排新的。
 - Instagram 第一条评论：Buffer 免费版不能带，发出后用浏览器补（commentByHand）。
 """
 import json
@@ -40,8 +41,12 @@ def main():
         url = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/{F['tag']}/{e['file']}"
         try:
             urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=60).close()
-            if e["text"] in buffer.existing_texts(c):
-                print(f"::notice title={c['service']}::已经排过了，跳过")
+            node = buffer.existing_texts(c).get(e["text"])
+            if node and node["id"] == e.get("replace") and node["status"] == "scheduled":  # 改时间：先删旧的，确认没了再排
+                buffer.delete_post(node["id"])
+                node = buffer.existing_texts(c).get(e["text"])
+            if node:
+                print(f"::notice title={c['service']}::已经排过了，跳过（{node['id']} {node['status']}）")
                 continue
             video = {"url": url}
             if "thumbnailOffset" in e:

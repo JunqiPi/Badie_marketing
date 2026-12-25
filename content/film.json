@@ -1,25 +1,25 @@
 {
   "approved": true,
-  "due": "2026-12-27T03:00:00.000Z",
+  "due": "2026-12-26T03:00:00.000Z",
   "tag": "film-2026-12-26-pov",
   "instagram": {
     "file": "pov-instagram.mp4",
     "text": "today we take on world-class men's singles!!\n#badminton #badmintonlovers #badmintonplayer",
     "thumbnailOffset": 108310,
     "commentByHand": "can anyone guess which match this is?",
-    "scheduled": "6b2db9df1444d0e1aa1608ef"
+    "replace": "6b2db9df1444d0e1aa1608ef"
   },
   "youtube": {
     "file": "pov.mp4",
     "title": "POV: the pressure of world-class men's singles",
     "text": "today we take on world-class men's singles!!\n12 real rallies, rebuilt in 3D so you see them through the player's eyes. can anyone guess which match this is?\nWe're Badie, an app that helps you find people to play badminton with: badie.rsvp\n#badminton #badmintonlovers #badmintonplayer #shorts",
-    "scheduled": "6b2db9b62b0a8710749c93b5"
+    "replace": "6b2db9b62b0a8710749c93b5"
   },
   "threads": {
     "file": "pov.mp4",
     "topic": "Badminton",
     "text": "today we take on world-class men's singles!!\n12 real rallies, rebuilt in 3D so you see them through the player's eyes 😵‍💫",
     "reply": "can anyone guess which match this is?",
-    "scheduled": "6b2db9b53b7750b7ea58bf61"
+    "replace": "6b2db9b53b7750b7ea58bf61"
   }
 }

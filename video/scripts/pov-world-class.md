@@ -51,7 +51,7 @@ We're Badie, an app that helps you find people to play badminton with: badie.rsv
 ```
 
 ## 时间和做法
-- 同一时间：**12-26（周六）19:00 洛杉矶**（用户 12-24 16:27 回“可以发”）。
+- 同一时间：**12-25（周五）19:00 洛杉矶**（用户 12-24 16:27 回“可以发”；原来排 12-26，用户 12-25 说“最近”指当天、最晚今晚要发，改到 12-25）。
 - Instagram、YouTube 英文、Threads（话题 Badminton）：Buffer 定时，成片放本仓库 Release。Instagram 的封面图接在片尾 0.1 秒，用它当封面帧（Buffer 只能选片中一帧）。
 - TikTok：用户用手机自己发，提前把片子和文案发给用户。
 - YouTube 日文、韩文：没连 Buffer，浏览器插件一次最多传 10.4 MB，要用户在上传页自己选文件。
