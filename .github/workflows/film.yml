@@ -1,0 +1,20 @@
+# 把一条大片子排进 Buffer（Instagram、YouTube 英文、Threads 同一分钟）。内容：content/film.json，没有 "approved": true 就什么都不做。单独用 claude/film 分支，不碰文字帖那个任务。
+name: Film
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/film]
+    paths: [content/film.json]
+permissions:
+  contents: read
+concurrency:
+  group: film
+jobs:
+  film:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 publish/film.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}

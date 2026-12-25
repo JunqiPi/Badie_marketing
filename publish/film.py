@@ -1,0 +1,64 @@
+"""把一条大片子排进 Buffer：Instagram、YouTube 英文频道、Threads 同一分钟发。内容在 content/film.json。
+
+- 只有 "approved": true 才排（用户回“发”之后才改成 true）。
+- 成片在本仓库的 Release 里（公开网址，Buffer 从那里取）。
+- 已经排过同样文字的平台会跳过，可以重跑。
+"""
+import json
+import os
+import sys
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import buffer
+
+F = json.loads((Path(__file__).resolve().parent.parent / "content/film.json").read_text(encoding="utf-8"))
+
+
+def meta(service, e, assets):
+    if service == "instagram":
+        return {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True, "firstComment": e["firstComment"]}}
+    if service == "youtube":
+        return {"youtube": {"type": "short", "title": e["title"], "categoryId": "17", "madeForKids": False, "isAiGenerated": True}}
+    return {"threads": {"topic": e["topic"], "thread": [{"text": e["text"], "assets": assets}, {"text": e["reply"], "assets": []}]}}
+
+
+def main():
+    if F.get("approved") is not True:
+        print("::notice title=没排::还没确认")
+        return
+    failed = False
+    for c in buffer.channels():
+        e = F.get(c["service"])
+        if not e:
+            continue
+        url = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/{F['tag']}/{e['file']}"
+        try:
+            urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=60).close()
+            if e["text"] in buffer.existing_texts(c):
+                print(f"::notice title={c['service']}::已经排过了，跳过")
+                continue
+            video = {"url": url}
+            if "thumbnailOffset" in e:
+                video["metadata"] = {"thumbnailOffset": e["thumbnailOffset"]}
+            assets = [{"video": video}]
+            r = buffer.gql(
+                """mutation($input: CreatePostInput!) { createPost(input: $input) {
+                     ... on PostActionSuccess { post { id dueAt status } }
+                     ... on MutationError { message } } }""",
+                {"input": {"text": e["text"], "channelId": c["id"], "schedulingType": "automatic", "mode": "customScheduled",
+                           "dueAt": F["due"], "assets": assets, "metadata": meta(c["service"], e, assets)}},
+            )["createPost"]
+            if "message" in r:
+                raise RuntimeError(r["message"])
+            print(f"::notice title=排好了::{c['service']} {r['post']['dueAt']} status={r['post']['status']} id={r['post']['id']}")
+        except (Exception, SystemExit) as x:  # 一个平台失败不影响其他平台
+            failed = True
+            print(f"::error title=没排成::{c['service']}: {x}")
+    if failed:
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()
