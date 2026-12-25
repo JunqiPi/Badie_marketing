@@ -182,4 +182,4 @@ if __name__ == "__main__":
             if f["name"] == "video":
                 for x in fields(base(f["type"])):
                     sub = fields(base(x["type"]))
-                    print(f"::notice title=视频的 {x['name']}:{base(x['type'])}::" + (" ; ".join(f"{y['name']}:{base(y['type'])} {y.get('description') or ''}"[:200] for y in sub) or (x.get("description") or "")))
+                    print(f"::notice title=视频的 {x['name']}:{base(x['type'])}::" + (" ; ".join(f"{y['name']}:{base(y['type'])} {y.get('description') or ''}"[:200] for y in sub) or (x.get("description") or "no note")))
