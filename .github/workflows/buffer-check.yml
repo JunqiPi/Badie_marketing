@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [claude/buffer-check]
-    paths: [publish/buffer.py, .github/workflows/buffer-check.yml]
+    paths: [publish/**, .github/workflows/buffer-check.yml]
 permissions:
   contents: read
 jobs:
@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - run: python3 publish/buffer.py stats
+      - run: python3 publish/buffer_schema.py channels && python3 publish/buffer_schema.py schema
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
 # 手动触发：2026-11-16-1640
