@@ -1,25 +1,21 @@
 {
   "approved": true,
-  "due": "2026-12-25T16:00:00.000Z",
-  "tag": "film-2026-12-26-pov",
+  "due": "2026-12-27T03:00:00.000Z",
+  "tag": "film-2026-12-26-backhand",
   "instagram": {
-    "file": "pov-instagram.mp4",
-    "text": "today we take on world-class men's singles!!\n#badminton #badmintonlovers #badmintonplayer",
-    "thumbnailOffset": 108310,
-    "commentByHand": "can anyone guess which match this is?",
-    "scheduled": "6b2e2ccc9150bd720a2bb241"
+    "file": "backhand-instagram.mp4",
+    "text": "okay our face would look exactly like this too 😳\n5 real rallies, rebuilt in 3D so you see them through the player's eyes. can anyone guess which match this is?\n#badminton #badmintonlovers #badmintonplayer",
+    "thumbnailOffset": 1500
   },
   "youtube": {
-    "file": "pov.mp4",
-    "title": "POV: the pressure of world-class men's singles",
-    "text": "today we take on world-class men's singles!!\n12 real rallies, rebuilt in 3D so you see them through the player's eyes. can anyone guess which match this is?\nWe're Badie, an app that helps you find people to play badminton with: badie.rsvp\n#badminton #badmintonlovers #badmintonplayer #shorts",
-    "scheduled": "6b2e2ccb1444d0e1aa380388"
+    "file": "backhand.mp4",
+    "title": "POV: you're world no. 1 and you just got backhand-smashed",
+    "text": "okay our face would look exactly like this too 😳\n5 real rallies, rebuilt in 3D so you see them through the player's eyes. can anyone guess which match this is?\nWe're Badie, an app that helps you find people to play badminton with: badie.rsvp\n#badminton #badmintonlovers #badmintonplayer #shorts"
   },
   "threads": {
-    "file": "pov.mp4",
+    "file": "backhand.mp4",
     "topic": "Badminton",
-    "text": "today we take on world-class men's singles!!\n12 real rallies, rebuilt in 3D so you see them through the player's eyes 😵‍💫",
-    "reply": "can anyone guess which match this is?",
-    "scheduled": "6b2e2cca6a8dfd2bf7b26e0a"
+    "text": "pov: you're world no. 1 and you just got backhand-smashed 😳\n5 real rallies, rebuilt in 3D through the player's eyes",
+    "reply": "can anyone guess which match this is?"
   }
 }
