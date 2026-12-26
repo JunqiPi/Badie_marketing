@@ -27,6 +27,18 @@ def meta(service, e, assets):
 
 
 def main():
+    if F.get("cancel"):  # 撤回还没发出去的排期：只删列出来的编号，删完再查一遍
+        left = []
+        for c in buffer.channels():
+            for node in list(buffer.existing_texts(c).values()):
+                if node["id"] in F["cancel"] and node["status"] == "scheduled":
+                    buffer.delete_post(node["id"])
+                    print(f"::notice title=撤掉了::{c['service']} {node['id']}")
+            left += [n["id"] for n in buffer.existing_texts(c).values() if n["id"] in F["cancel"]]
+        print(f"::notice title=撤完::还剩 {len(left)} 条 {left}")
+        if left:
+            raise SystemExit(1)
+        return
     if F.get("approved") is not True:
         print("::notice title=没排::还没确认")
         return

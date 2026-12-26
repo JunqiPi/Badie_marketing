@@ -1,5 +1,5 @@
 {
-  "approved": true,
+  "approved": false,
   "due": "2026-12-27T03:00:00.000Z",
   "tag": "film-2026-12-26-backhand",
   "instagram": {
@@ -17,5 +17,10 @@
     "topic": "Badminton",
     "text": "pov: you're world no. 1 and you just got backhand-smashed 😳\n5 real rallies, rebuilt in 3D through the player's eyes",
     "reply": "can anyone guess which match this is?"
-  }
+  },
+  "cancel": [
+    "6b303a28b240e18b8721e032",
+    "6b303a276a8dfd2bf7693219",
+    "6b303a26e70c382fd89e2ab3"
+  ]
 }
