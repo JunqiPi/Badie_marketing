@@ -23,6 +23,8 @@ def meta(service, e, assets):
         return {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}}
     if service == "youtube":
         return {"youtube": {"type": "short", "title": e["title"], "categoryId": "17", "madeForKids": False, "isAiGenerated": True}}
+    if not e.get("reply"):  # 只有一条，不做串文
+        return {"threads": {"topic": e["topic"]}}
     return {"threads": {"topic": e["topic"], "thread": [{"text": e["text"], "assets": assets}, {"text": e["reply"], "assets": []}]}}
 
 
